@@ -7,11 +7,6 @@ The following rules general rules apply to all steel nodes:
 | ------------- |:-------------|
 <sub> [[Building occupancy selection|NodeLoadBuildingOccupancyIdSelection]]</sub>|<sub>Selection of occupancy for determination of Risk Category</sub>|
 <sub> [[Building risk category|NodeLoadBuildingRiskCategory]]</sub>|<sub>Selection of Building risk category</sub>|
-# Combinations
-| <sub>Node name </sub>       | <sub>Description</sub>
-| ------------- |:-------------|
-<sub> [[Load combination list|NodeLoadLoadCombinationList]]</sub>|<sub>Selection of Building risk category</sub>|
-<sub> [[Combined value|NodeLoadCombinedValue]]</sub>|<sub>Selection of Building risk category</sub>|
 # Gravity
 ## Live
 | <sub>Node name </sub>       | <sub>Description</sub>
