@@ -5,7 +5,7 @@ The following rules general rules apply to all steel nodes:
 
 Below is the list of available nodes:
 
-#General
+# General
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
@@ -13,7 +13,7 @@ Below is the list of available nodes:
 <sub> [[Material mechanical properties|Steel.AISC.General.MaterialProperties.MaterialMechanicalProperties]]</sub>|<sub>Yield and ultimate stress for slected steel material as well as modulus of elasticity and shear modulus</sub>|
 
 
-#Tension
+# Tension
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
@@ -22,7 +22,7 @@ Below is the list of available nodes:
 <sub> [[Shear lag factor|Steel.AISC.Tension.ShearLagFactor]]</sub>|<sub>Shear lag factor</sub>|
 <sub> [[Effective net area |Steel.AISC.Tension.EffectiveNetArea]]</sub>|<sub>Effective area for tensile strength</sub>|
 
-#Compression
+# Compression
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
@@ -31,7 +31,7 @@ Below is the list of available nodes:
 
 
 
-#Flexure
+# Flexure
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
@@ -47,7 +47,7 @@ Below is the list of available nodes:
 <sub> [[Flexural web or wall local buckling|Steel.AISC.Flexure.FlexuralWebOrWallLocalBuckling]]</sub>|<sub>Flexural web or wall local buckling</sub>|
 <sub> [[Flexural leg or stem local buckling|Steel.AISC.Flexure.FlexuralLegOrStemLocalBuckling]]</sub>|<sub>Flexural leg or stem local buckling</sub>|
 
-#Shear
+# Shear
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
@@ -56,14 +56,14 @@ Below is the list of available nodes:
 <sub> [[Shear strength circular member|Steel.AISC.Shear.ShearStrengthCircular]]</sub>|<sub>Shear strength circular member</sub>|
 
 
-#Combination
+# Combination
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
 <sub> [[Combined forces member type selection|Steel.AISC.Combination.CombinationCaseId]]</sub>|<sub>Combined forces member type selection</sub>|
 <sub> [[Interaction ratio|Steel.AISC.Combination.InteractionRatio]]</sub>|<sub>Interaction ratio for the combination of forces</sub>|
 
-#Composite
+# Composite
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
@@ -80,7 +80,7 @@ Below is the list of available nodes:
 <sub> [[Composite steel I shape from shape from geometry|Steel.AISC.Composite.Sections.CompositeSectionI.FromGeometry]]</sub>|<sub>Composite steel I shape from shape from geometry</sub>|
 <sub> [[Composite steel general shape|Steel.AISC.Composite.Sections.CompositeSectionGeneral.FromShape]]</sub>|<sub>Composite steel general shape</sub>|
 
-#Connection
+# Connection
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
