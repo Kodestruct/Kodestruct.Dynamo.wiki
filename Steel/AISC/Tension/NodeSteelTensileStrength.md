@@ -2,7 +2,7 @@
 
 # Tensile strength #
 Member tensile strength 
-##Input parameters:##
+## Input parameters:
 * F_y
 * F_u
 * A_e
