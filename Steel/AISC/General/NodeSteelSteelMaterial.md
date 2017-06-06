@@ -1,11 +1,11 @@
 [[/images/Kodestruct.Steel.AISC.General.RecommendedMaterialSelection.Large.png]]
 
-#Recommended material selection #
+# Recommended material selection #
 Selection of material and grade for structural steel
-##Input parameters:##
+## Input parameters:##
 * d_b
 
-##Output parameters:##
+## Output parameters:##
 * SteelMaterialId
 
 
