@@ -9,3 +9,6 @@ Kodestruct nodes allow you to perform structural calculations directly in Dynamo
 1. [[General|General]]
 1. [[Wood|Wood]]
 1. [[Aluminum|Aluminum]]
+
+You can find some useful videos here:
+[https://vimeo.com/197742596](https://vimeo.com/197742596)
