@@ -1,4 +1,4 @@
-[[/images//Icons/Steel/UI/Kodestruct.Steel.AISC.Combination.CombinedForcesMemberTypeSelection.Large.png]]
+[[/images/Icons/Steel/UI/Kodestruct.Steel.AISC.Combination.CombinedForcesMemberTypeSelection.Large.png]]
 
 # Recommended material selection 
 Selection of material and grade for structural steel
