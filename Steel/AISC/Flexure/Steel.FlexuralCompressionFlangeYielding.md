@@ -1,8 +1,8 @@
 [[Steel.AISC.Flexure.FlexuralCompressionFlangeYielding.Large.png]]
 
-#Flexural compression flange yielding #
+# Flexural compression flange yielding 
 Flexural compression flange yielding 
-##Input parameters:##
+## Input parameters:
 * Shape
 * BendingAxis
 * FlexuralCompressionLocation
@@ -10,7 +10,8 @@ Flexural compression flange yielding
 * E
 * IsRolledMember
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiM_n
 * IsApplicableLimitState
 

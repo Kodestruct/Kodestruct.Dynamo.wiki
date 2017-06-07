@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Connection.WeldGroupPatternSelection.Large.png]]
 
-#Weld group pattern selection#
+# Weld group pattern selection
 Weld group pattern selection
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * WeldGroupPattern
 
 

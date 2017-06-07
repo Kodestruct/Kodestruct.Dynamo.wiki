@@ -1,8 +1,8 @@
 [[Steel.AISC.Compression.TorsionalAndFlexuralTorsionalBucklingStrength.Large.png]]
 
-#TorsionalAndFlexuralTorsionalBucklingStrength#
+# TorsionalAndFlexuralTorsionalBucklingStrength
 Torsional and flexural torsional buckling strength
-##Input parameters:##
+## Input parameters:
 * Shape
 * L_ex
 * L_ey
@@ -11,7 +11,8 @@ Torsional and flexural torsional buckling strength
 * E
 * IsRolledMember
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiP_n
 
 

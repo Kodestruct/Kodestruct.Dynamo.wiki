@@ -1,12 +1,13 @@
 [[Steel.AISC.Connection.Bolted.BoltGroupStrength.Large.png]]
 
-#Eccentrically loaded bolt group strength#
+# Eccentrically loaded bolt group strength
 Eccentrically loaded bolt group strength
-##Input parameters:##
+## Input parameters:
 * C_BoltGroup
 * phiR_nv
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

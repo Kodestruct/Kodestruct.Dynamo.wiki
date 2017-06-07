@@ -1,6 +1,12 @@
 [[Steel.AISC.FloorVibrations.FundamentalFrequency.BeamFrequencySingle.Large.png]]
 
+# Beam frequency single
+Beam frequency single
+## Input parameters:
+* Delta
 
+## Output parameters:
+* f_n
 
 
 ***

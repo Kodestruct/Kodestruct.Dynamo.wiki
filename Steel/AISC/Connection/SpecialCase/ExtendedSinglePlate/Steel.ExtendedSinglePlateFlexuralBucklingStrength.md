@@ -1,14 +1,15 @@
 [[Steel.AISC.Connection.SpecialCase.ExtendedSinglePlate.ExtendedSinglePlateFlexuralBucklingStrength.Large.png]]
 
-#Extended single plate flexural buckling strength#
+# Extended single plate flexural buckling strength
 Flexural strength of extended single plate
-##Input parameters:##
+## Input parameters:
 * a_bolts
 * t_p
 * d_pl
 * F_y
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiM_n
 
 

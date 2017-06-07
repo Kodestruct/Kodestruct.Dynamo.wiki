@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.Bolted.SlipCriticalBoltShearStrength.Large.png]]
 
-#Slip-critical bolt shear strength#
+# Slip-critical bolt shear strength
 Slip-critical bolt shear strength
-##Input parameters:##
+## Input parameters:
 * d_b
 * BoltMaterialId
 * BoltHoleType
@@ -10,7 +10,8 @@ Slip-critical bolt shear strength
 * BoltFayingSurfaceClass
 * NumberShearPlanes
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

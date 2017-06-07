@@ -1,6 +1,13 @@
 [[Steel.AISC.FloorVibrations.Acceleration.FloorAccelerationLimit.Large.png]]
 
+# Floor acceleration limit
+Floor acceleration limit
+## Input parameters:
+* FloorSeviceOccupancyId
+* Code
 
+## Output parameters:
+* a_g_RatioMax
 
 
 ***

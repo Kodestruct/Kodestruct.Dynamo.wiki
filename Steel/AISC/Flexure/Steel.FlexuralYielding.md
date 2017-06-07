@@ -1,8 +1,8 @@
 [[Steel.AISC.Flexure.FlexuralYielding.Large.png]]
 
-#Flexural yielding#
+# Flexural yielding
 Flexural yielding
-##Input parameters:##
+## Input parameters:
 * Shape
 * BendingAxis
 * FlexuralCompressionLocation
@@ -10,7 +10,8 @@ Flexural yielding
 * E
 * IsRolledMember
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiM_n
 * IsApplicable
 

@@ -1,14 +1,15 @@
 [[Steel.AISC.Connection.AffectedElements.GussetPlateEffectiveCompressionLength.Large.png]]
 
-#GussetPlateEffectiveCompressionLength#
+# GussetPlateEffectiveCompressionLength
 Gusset plate effective compression length
-##Input parameters:##
+## Input parameters:
 * GussetPlateConfigurationId
 * l_1
 * l_2
 * IsGussetCompactConfiguration
 * Code
-##Output parameters:##
+
+## Output parameters:
 * KL_gusset
 
 

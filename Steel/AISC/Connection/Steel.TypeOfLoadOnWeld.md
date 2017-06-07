@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Connection.LoadTypeAndDirection.Large.png]]
 
-#Weld load type and direction#
+# Weld load type and direction
 Load type and direction for weld
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * WeldLoadTypeId
 
 

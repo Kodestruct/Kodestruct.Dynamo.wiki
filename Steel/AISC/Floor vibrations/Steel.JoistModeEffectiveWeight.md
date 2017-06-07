@@ -1,6 +1,17 @@
 [[Steel.AISC.FloorVibrations.EffectiveProperties.JoistModeEffectiveWeight.Large.png]]
 
+# Joist mode effective weight
+Joist mode effective weight
+## Input parameters:
+* w_j
+* B_j
+* L_j
+* S_j
+* AdjacentSpanWeightIncreaseType
+* Code
 
+## Output parameters:
+* W_j
 
 
 ***

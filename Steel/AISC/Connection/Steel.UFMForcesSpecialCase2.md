@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.UniformForceMethod.UFMForcesSpecialCase2.Large.png]]
 
-#UFM forces special case 2#
+# UFM forces special case 2
 Connection interface forces per Uniform Force Method for brace connection.  Case when beam shear reaction contribution is reduced by a force  DeltaV_b.
-##Input parameters:##
+## Input parameters:
 * d_b
 * d_c
 * theta
@@ -17,7 +17,8 @@ Connection interface forces per Uniform Force Method for brace connection.  Case
 * M_d
 * A_ub
 * Code
-##Output parameters:##
+
+## Output parameters:
 * V_uc
 * V_ub
 * M_ub

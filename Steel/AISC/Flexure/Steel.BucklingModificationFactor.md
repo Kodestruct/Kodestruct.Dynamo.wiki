@@ -1,14 +1,15 @@
 [[Steel.AISC.Flexure.BucklingModificationFactor.Large.png]]
 
-#Buckling modification factor#
+# Buckling modification factor
 Buckling modification factor
-##Input parameters:##
+## Input parameters:
 * M_A
 * M_B
 * M_C
 * M_max
 * Code
-##Output parameters:##
+
+## Output parameters:
 * C_b
 
 

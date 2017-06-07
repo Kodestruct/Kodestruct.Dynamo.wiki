@@ -1,13 +1,14 @@
 [[Steel.AISC.Connection.Bolted.BoltClearDistance.Large.png]]
 
-#Bolt clear distance#
+# Bolt clear distance
 Bolt minimum edge distance
-##Input parameters:##
+## Input parameters:
 * l_BoltEdge
 * l_BoltCenter
 * d_hole
 * Code
-##Output parameters:##
+
+## Output parameters:
 * l_cEdge
 * l_cCenter
 

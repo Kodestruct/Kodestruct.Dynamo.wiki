@@ -1,12 +1,13 @@
 [[Steel.AISC.Composite.Anchor.DesignSumOfAnchorStrengths.Large.png]]
 
-#Sum of anchor strength for beam design#
+# Sum of anchor strength for beam design
 Strength of headed stud anchor
-##Input parameters:##
+## Input parameters:
 * N_anchors
 * Q_n
 * Code
-##Output parameters:##
+
+## Output parameters:
 * SumQ_n
 
 

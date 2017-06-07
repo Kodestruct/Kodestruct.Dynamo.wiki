@@ -1,15 +1,16 @@
 [[Steel.AISC.Connection.AffectedElements.WebCompressionBuckling.Large.png]]
 
-#Concentrated force web compression buckling#
+# Concentrated force web compression buckling
 Concentrated force web compression buckling
-##Input parameters:##
+## Input parameters:
 * t_w
 * h_web
 * F_yw
 * d
 * l_edge
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

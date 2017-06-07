@@ -1,14 +1,15 @@
 [[Steel.AISC.Connection.AffectedElements.ConnectedElementStrengthInShear.Large.png]]
 
-#Connected element strength in shear #
+# Connected element strength in shear 
 Connected element strength in shear 
-##Input parameters:##
+## Input parameters:
 * A_gv
 * F_y
 * F_u
 * A_nv
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

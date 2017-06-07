@@ -1,6 +1,12 @@
 [[Kodestruct.Steel.AISC.FloorVibrations.EffectiveProperties.JoistToGirderConnectionTypeSelection.Large.png]]
 
+# Joist to girder connection type selection
+Joist to girder connection type selection
+## Input parameters:
+* 
 
+## Output parameters:
+* JoistToGirderConnectionType
 
 
 ***

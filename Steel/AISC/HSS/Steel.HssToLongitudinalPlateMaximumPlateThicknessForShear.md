@@ -1,8 +1,8 @@
 [[Steel.AISC.HSS.ConcentratedForce.LongitudinalPlate.HssToLongitudinalPlateMaximumPlateThicknessForShear.Large.png]]
 
-#HSS to longitudinal plate maximum plate thickness#
+# HSS to longitudinal plate maximum plate thickness
 Maximum plate thickness for shear load
-##Input parameters:##
+## Input parameters:
 * HssSection
 * PlateSection
 * F_y
@@ -10,7 +10,8 @@ Maximum plate thickness for shear load
 * IsTensionHss
 * P_uHss
 * M_uHss
-##Output parameters:##
+
+## Output parameters:
 * t_max
 
 

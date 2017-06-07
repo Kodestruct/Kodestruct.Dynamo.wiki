@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Connection.BoltHoleTypeSelection.Large.png]]
 
-#Bolt hole type selection#
+# Bolt hole type selection
 Bolt hole type
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * BoltHoleType
 
 

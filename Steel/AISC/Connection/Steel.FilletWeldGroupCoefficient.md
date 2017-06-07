@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.Welded.FilletWeldGroupCoefficient.Large.png]]
 
-#Eccentrically loaded weld group coefficient#
+# Eccentrically loaded weld group coefficient
 Eccentrically loaded weld group coefficient
-##Input parameters:##
+## Input parameters:
 * WeldGroupPattern
 * l_Weld_horizontal
 * l_Weld_vertical
@@ -10,7 +10,8 @@ Eccentrically loaded weld group coefficient
 * theta
 * IsLoadOutOfPlane
 * Code
-##Output parameters:##
+
+## Output parameters:
 * C_WeldGroup
 
 

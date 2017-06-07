@@ -1,15 +1,16 @@
 [[Steel.AISC.Connection.AffectedElements.GussetPlateConfigurationCompactness.Large.png]]
 
-#Gusset plate configuration compactness#
+# Gusset plate configuration compactness
 Gusset plate configuration compactness
-##Input parameters:##
+## Input parameters:
 * t_g
 * c_Gusset
 * F_y
 * E
 * l_1
 * Code
-##Output parameters:##
+
+## Output parameters:
 * IsGussetCompactConfiguration
 
 

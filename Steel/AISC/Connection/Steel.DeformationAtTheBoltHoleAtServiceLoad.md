@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Connection.BoltHoleDeformationSelection.Large.png]]
 
-#Bolt hole deformation selection#
+# Bolt hole deformation selection
 Bolt hole deformation
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * BoltHoleDeformationType
 
 

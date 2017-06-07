@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Combination.CombinedForcesMemberTypeSelection.Large.png]]
 
-#Combined forces member type selection#
+# Combined forces member type selection
 Combined forces member type selection
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * CombinationCaseId
 
 

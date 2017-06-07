@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Composite.Anchor.DeckConditionSelection.Large.png]]
 
-#Deck condition selection#
+# Deck condition selection
 Strength of headed  anchor
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * HeadedAnchorDeckCondition
 
 

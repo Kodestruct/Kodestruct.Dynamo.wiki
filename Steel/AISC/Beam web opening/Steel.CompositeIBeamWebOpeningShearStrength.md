@@ -1,6 +1,26 @@
 [[Steel.AISC.Connection.BeamWebOpening.CompositeIBeamWebOpeningShearStrength.Large.png]]
 
+# Composite I-Beam web opening shear strength
+Composite I-Beam web opening shear strength
+## Input parameters:
+* IShape
+* b_eff
+* h_solid
+* h_rib
+* F_y
+* fc_prime
+* N_anchors
+* Q_n
+* N_o
+* a_o
+* h_op
+* e_op
+* t_r
+* b_r
+* IsSingleSideReinforcement
 
+## Output parameters:
+* phiV_n
 
 
 ***

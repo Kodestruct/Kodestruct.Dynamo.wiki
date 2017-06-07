@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Connection.BoltFayingSurfaceSelection.Large.png]]
 
-#Bolt faying surface selection#
+# Bolt faying surface selection
 Bolt faying surface selection
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * BoltFayingSurfaceClass
 
 

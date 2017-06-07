@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.HSS.ConcentratedForce.TransversePlateTypeSelection.Large.png]]
 
-#HSS transverse plate type#
+# HSS transverse plate type
 Hss transverse plate type
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * HssTransversePlateType
 
 

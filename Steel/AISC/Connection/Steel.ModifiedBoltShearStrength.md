@@ -1,15 +1,16 @@
 [[Steel.AISC.Connection.Bolted.ModifiedBoltShearStrength.Large.png]]
 
-#Bearing bolt combined tension and shear#
+# Bearing bolt combined tension and shear
 Bearing bolt combined tension and shear
-##Input parameters:##
+## Input parameters:
 * V_u
 * d_b
 * BoltMaterialId
 * BoltThreadCase
 * NumberShearPlanes
 * Code
-##Output parameters:##
+
+## Output parameters:
 * Nominal tensile stress modified to include the effects of shear stress 
 
 

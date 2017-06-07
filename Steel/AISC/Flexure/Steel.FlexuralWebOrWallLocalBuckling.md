@@ -1,8 +1,8 @@
 [[Steel.AISC.Flexure.FlexuralWebOrWallLocalBuckling.Large.png]]
 
-#Flexural web or wall local buckling#
+# Flexural web or wall local buckling
 Flexural web or wall local buckling
-##Input parameters:##
+## Input parameters:
 * Shape
 * BendingAxis
 * FlexuralCompressionLocation
@@ -10,7 +10,8 @@ Flexural web or wall local buckling
 * E
 * IsRolledMember
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiM_n
 * IsApplicableLimitState
 

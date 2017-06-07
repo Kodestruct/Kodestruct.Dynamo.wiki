@@ -1,6 +1,12 @@
 [[Kodestruct.Steel.AISC.FloorVibrations.EffectiveProperties.BeamLocationSelection.Large.png]]
 
+# Beam location selection
+Beam location selection
+## Input parameters:
+* 
 
+## Output parameters:
+* BeamLocation
 
 
 ***

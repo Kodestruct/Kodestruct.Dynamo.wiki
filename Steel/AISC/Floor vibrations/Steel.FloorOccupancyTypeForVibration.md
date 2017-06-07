@@ -1,6 +1,12 @@
 [[Kodestruct.Steel.AISC.FloorVibrations.Acceleration.FloorOccupancyTypeForVibrationSelection.Large.png]]
 
+# Floor occupancy type for vibration
+Floor occupancy type for vibration
+## Input parameters:
+* 
 
+## Output parameters:
+* FloorSeviceOccupancyId
 
 
 ***

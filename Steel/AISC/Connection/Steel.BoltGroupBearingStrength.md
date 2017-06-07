@@ -1,14 +1,15 @@
 [[Steel.AISC.Connection.AffectedElements.BoltGroupBearingStrength.Large.png]]
 
-#Bolt group bearing strength#
+# Bolt group bearing strength
 Strength of bolt group for the bearing on base material limit state
-##Input parameters:##
+## Input parameters:
 * N_BoltRowParallel
 * N_BoltRowPerpendicular
 * phiR_nFirstRow
 * phiR_nInnerRow
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

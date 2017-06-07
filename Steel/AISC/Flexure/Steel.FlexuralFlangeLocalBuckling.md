@@ -1,8 +1,8 @@
 [[Steel.AISC.Flexure.FlexuralFlangeLocalBuckling.Large.png]]
 
-#Flexural  flange local buckling #
+# Flexural  flange local buckling 
 Flexural  flange local buckling 
-##Input parameters:##
+## Input parameters:
 * Shape
 * BendingAxis
 * FlexuralCompressionLocation
@@ -10,7 +10,8 @@ Flexural  flange local buckling
 * E
 * IsRolledMember
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiM_n
 * IsApplicableLimitState
 

@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Connection.GussetConfigurationSelection.Large.png]]
 
-#Gusset plate configuration selection#
+# Gusset plate configuration selection
 Gusset plate configuration selection
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * GussetPlateConfigurationId
 
 

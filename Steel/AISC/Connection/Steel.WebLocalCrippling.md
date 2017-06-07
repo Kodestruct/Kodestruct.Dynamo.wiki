@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.AffectedElements.WebLocalCrippling.Large.png]]
 
-#Concentrated force web local crippling #
+# Concentrated force web local crippling 
 Concentrated force web local crippling 
-##Input parameters:##
+## Input parameters:
 * t_w
 * t_f
 * l_b
@@ -11,7 +11,8 @@ Concentrated force web local crippling
 * E
 * l_edge
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

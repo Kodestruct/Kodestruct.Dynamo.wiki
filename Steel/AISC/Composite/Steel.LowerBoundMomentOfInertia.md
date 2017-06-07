@@ -1,8 +1,8 @@
 [[Steel.AISC.Composite.Flexure.LowerBoundMomentOfInertia.Large.png]]
 
-#Lower-bound moment of inertia#
+# Lower-bound moment of inertia
 Lower-bound moment of inertia
-##Input parameters:##
+## Input parameters:
 * Shape
 * b_eff
 * h_solid
@@ -11,7 +11,8 @@ Lower-bound moment of inertia
 * fc_prime
 * SumQ_n
 * Code
-##Output parameters:##
+
+## Output parameters:
 * I_LB
 
 

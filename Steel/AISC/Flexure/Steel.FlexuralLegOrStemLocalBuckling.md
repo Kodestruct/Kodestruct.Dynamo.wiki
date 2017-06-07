@@ -1,8 +1,8 @@
 [[Steel.AISC.Flexure.FlexuralLegOrStemLocalBuckling.Large.png]]
 
-#Flexural leg or stem local buckling#
+# Flexural leg or stem local buckling
 Flexural leg or stem local buckling
-##Input parameters:##
+## Input parameters:
 * Shape
 * BendingAxis
 * F_y
@@ -11,7 +11,8 @@ Flexural leg or stem local buckling
 * FlexuralBracingCase
 * IsRolledMember
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiM_n
 * IsApplicableLimitState
 

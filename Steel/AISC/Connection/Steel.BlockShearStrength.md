@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.AffectedElements.BlockShearStrength.Large.png]]
 
-#Block shear strength#
+# Block shear strength
 Block shear strength
-##Input parameters:##
+## Input parameters:
 * A_gv
 * A_nv
 * A_nt
@@ -10,7 +10,8 @@ Block shear strength
 * F_u
 * StressDistibutionType
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

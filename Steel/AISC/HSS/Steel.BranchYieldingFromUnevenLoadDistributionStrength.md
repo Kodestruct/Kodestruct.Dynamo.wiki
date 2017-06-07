@@ -1,8 +1,8 @@
 [[Steel.AISC.HSS.Truss.BranchYieldingFromUnevenLoadDistributionStrength.Large.png]]
 
-#Branch yielding from uneven load distribution strength#
+# Branch yielding from uneven load distribution strength
 Branch yielding from uneven load distribution strength
-##Input parameters:##
+## Input parameters:
 * HssTrussConnectionMemberType
 * HssTrussConnectionClassification
 * MainBranchSection
@@ -19,7 +19,8 @@ Branch yielding from uneven load distribution strength
 * M_uChord
 * O_v
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiP_nMain
 * phiP_nSec
 * IsApplicableMain

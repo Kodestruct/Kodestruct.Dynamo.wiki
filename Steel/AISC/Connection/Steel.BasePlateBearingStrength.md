@@ -1,11 +1,12 @@
 [[Steel.AISC.Connection.BasePlate.Bearing.BasePlateBearingStrength.Large.png]]
 
-#Base plate bearing strength#
+# Base plate bearing strength
 Base plate bearing strength
-##Input parameters:##
+## Input parameters:
 * BasePlateShape
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiP_p
 
 

@@ -1,8 +1,8 @@
 [[Steel.AISC.Flexure.LimitingLengthForFlexuralYielding.Large.png]]
 
-#Limiting length for flexural yielding#
+# Limiting length for flexural yielding
 Limiting length for flexural yielding
-##Input parameters:##
+## Input parameters:
 * Shape
 * BendingAxis
 * FlexuralCompressionLocation
@@ -10,7 +10,8 @@ Limiting length for flexural yielding
 * E
 * IsRolledMember
 * Code
-##Output parameters:##
+
+## Output parameters:
 * L_r
 * IsApplicable
 

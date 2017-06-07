@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.Bolted.MaximumTensileForceWithEffectsOfPryingAction.Large.png]]
 
-#Prying action maximum tension force#
+# Prying action maximum tension force
 Prying action maximum tension force
-##Input parameters:##
+## Input parameters:
 * d_b
 * d_hole
 * t_p
@@ -12,7 +12,8 @@ Prying action maximum tension force
 * B_bolt
 * F_u
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiT_n
 
 

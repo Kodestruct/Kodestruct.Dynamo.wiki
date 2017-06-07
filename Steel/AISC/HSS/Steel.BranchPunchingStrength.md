@@ -1,8 +1,8 @@
 [[Steel.AISC.HSS.Truss.BranchPunchingStrength.Large.png]]
 
-#Branch punching strength#
+# Branch punching strength
 Branch punching strength
-##Input parameters:##
+## Input parameters:
 * HssTrussConnectionMemberType
 * HssTrussConnectionClassification
 * MainBranchSection
@@ -19,7 +19,8 @@ Branch punching strength
 * M_uChord
 * O_v
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiP_nMain
 * phiP_nSec
 * IsApplicableMain

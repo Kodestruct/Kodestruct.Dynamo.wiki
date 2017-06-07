@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.UniformForceMethod.UFMForcesSpecialCase3.Large.png]]
 
-#UFM forces special case 3#
+# UFM forces special case 3
 Connection interface forces per Uniform Force Method for brace connection.  Case when gusset is connected to beam only.
-##Input parameters:##
+## Input parameters:
 * d_b
 * d_c
 * theta
@@ -14,7 +14,8 @@ Connection interface forces per Uniform Force Method for brace connection.  Case
 * M_d
 * A_ub
 * Code
-##Output parameters:##
+
+## Output parameters:
 * H_ub
 * V_ub
 * M_ub

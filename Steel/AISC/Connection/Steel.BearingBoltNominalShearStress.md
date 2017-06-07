@@ -1,12 +1,13 @@
 [[Steel.AISC.Connection.Bolted.BearingBoltNominalShearStress.Large.png]]
 
-#Bolt nominal shear stress#
+# Bolt nominal shear stress
 Bolt nominal shear stress from AISC Table J3.2
-##Input parameters:##
+## Input parameters:
 * BoltMaterialId
 * BoltThreadCase
 * Code
-##Output parameters:##
+
+## Output parameters:
 * F_nv
 
 

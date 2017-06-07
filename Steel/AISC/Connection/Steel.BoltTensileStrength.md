@@ -1,13 +1,14 @@
 [[Steel.AISC.Connection.Bolted.BoltTensileStrength.Large.png]]
 
-#Bolt tensile strength#
+# Bolt tensile strength
 Bolt tensile strength
-##Input parameters:##
+## Input parameters:
 * d_b
 * BoltMaterialId
 * BoltThreadCase
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_nt
 
 

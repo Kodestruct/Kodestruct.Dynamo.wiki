@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.AffectedElements.ConnectedElementStrengthInFlexure.Large.png]]
 
-#Connected element strength in flexure #
+# Connected element strength in flexure 
 Connected element strength in flexure 
-##Input parameters:##
+## Input parameters:
 * Section
 * L_b
 * F_y
@@ -13,7 +13,8 @@ Connected element strength in flexure
 * IsCompactDoublySymmetricForFlexure
 * C_b
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiM_n
 
 

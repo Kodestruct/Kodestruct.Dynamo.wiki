@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.SpecialCase.ExtendedSinglePlate.StabilizedExtendedSinglePlateTorsionalStrength.Large.png]]
 
-#Stabilized extended single plate torsional strength#
+# Stabilized extended single plate torsional strength
 Torsional strength of extended single plate per AISC SCM Chapter 10
-##Input parameters:##
+## Input parameters:
 * R_u
 * F_yp
 * d_pl
@@ -12,7 +12,8 @@ Torsional strength of extended single plate per AISC SCM Chapter 10
 * b_f
 * t_w
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiM_n
 
 

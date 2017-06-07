@@ -1,8 +1,8 @@
 [[Steel.AISC.Combination.InteractionRatio.Large.png]]
 
-#Interaction ratio#
+# Interaction ratio
 Interaction ratio for the combination of forces
-##Input parameters:##
+## Input parameters:
 * CombinationCaseId
 * N_u
 * T_uTorsion
@@ -15,7 +15,8 @@ Interaction ratio for the combination of forces
 * phiM_ny
 * phiV_nr
 * Code
-##Output parameters:##
+
+## Output parameters:
 * InteractionRatio
 
 

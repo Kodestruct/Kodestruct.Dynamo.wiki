@@ -1,11 +1,12 @@
 [[Steel.AISC.Composite.Sections.CompositeSectionI.FromShapeId.Large.png]]
 
-#Composite steel I shape from shape Id#
+# Composite steel I shape from shape Id
 Composite steel I shape from shape Id
-##Input parameters:##
+## Input parameters:
 * ShapeId
 * Code
-##Output parameters:##
+
+## Output parameters:
 * CompositeSectionI
 
 

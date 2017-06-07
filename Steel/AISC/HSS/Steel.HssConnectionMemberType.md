@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.HSS.HssConnectionMemberTypeSelection.Large.png]]
 
-#HSS connection member type selection#
+# HSS connection member type selection
 HSS connection member type selection
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * HssConnectionMemberType
 
 

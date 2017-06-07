@@ -1,14 +1,15 @@
 [[Steel.AISC.Connection.Bolted.BoltHoleSize.Large.png]]
 
-#Bolt nominal hole dimension#
+# Bolt nominal hole dimension
 Bolt nominal hole dimension
-##Input parameters:##
+## Input parameters:
 * d_b
 * b_hole
 * BoltHoleType
 * IsTensionOrShear
 * Code
-##Output parameters:##
+
+## Output parameters:
 * d_hole
 
 

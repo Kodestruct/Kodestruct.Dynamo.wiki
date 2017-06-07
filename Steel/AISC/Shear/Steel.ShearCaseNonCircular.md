@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Shear.NonCircularShearCaseSelection.Large.png]]
 
-#RHS shear section properties#
+# Shear case selection for noncircular member
 Shear case noncircular
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * phiV_n
 
 

@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.SpecialCase.ExtendedSinglePlate.ExtendedSinglePlateMaxPlateThickness.Large.png]]
 
-#Extended single plate maximum plate thickness#
+# Extended single plate maximum plate thickness
 Extended single plate maximum plate thickness
-##Input parameters:##
+## Input parameters:
 * F_nv
 * d_b
 * C_prime
@@ -13,7 +13,8 @@ Extended single plate maximum plate thickness
 * L_ehPl
 * N_cols
 * Code
-##Output parameters:##
+
+## Output parameters:
 * t_max
 
 

@@ -1,11 +1,12 @@
 [[Steel.AISC.Connection.Bolted.MinimumBoltEdgeDistance.Large.png]]
 
-#Bolt minimum edge distance#
+# Bolt minimum edge distance
 Bolt minimum edge distance
-##Input parameters:##
+## Input parameters:
 * d_b
 * Code
-##Output parameters:##
+
+## Output parameters:
 * l_e
 
 

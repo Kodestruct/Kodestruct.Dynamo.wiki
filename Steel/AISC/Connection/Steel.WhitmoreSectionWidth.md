@@ -1,12 +1,13 @@
 [[Steel.AISC.Connection.AffectedElements.WhitmoreSectionWidth.Large.png]]
 
-#Whitmore section width#
+# Whitmore section width
 Width of Whitmore section
-##Input parameters:##
+## Input parameters:
 * l
 * b_con
 * Code
-##Output parameters:##
+
+## Output parameters:
 * b_Whitmore
 
 

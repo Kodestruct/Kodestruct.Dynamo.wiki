@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.AffectedElements.WebLocalYielding.Large.png]]
 
-#Concentrated force web local yielding#
+# Concentrated force web local yielding
 Concentrated force web local yielding
-##Input parameters:##
+## Input parameters:
 * t_w
 * F_yw
 * k
@@ -10,7 +10,8 @@ Concentrated force web local yielding
 * d
 * l_edge
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

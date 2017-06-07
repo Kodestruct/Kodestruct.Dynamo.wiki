@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Connection.BoltThreadInclusionSelection.Large.png]]
 
-#Bolt thread inclusion selection#
+# Bolt thread inclusion selection
 Bolt thread inclusion selection
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * BoltThreadCase
 
 

@@ -1,8 +1,8 @@
 [[Steel.AISC.HSS.ConcentratedForce.LongitudinalPlate.HssToLongitudinalPlateWallPlastification.Large.png]]
 
-#HSS to longitudinal plate wall plastification of member#
+# HSS to longitudinal plate wall plastification of member
 Strength of HSS to longitudinal plate wall plastification strength
-##Input parameters:##
+## Input parameters:
 * HssSection
 * PlateSection
 * F_y
@@ -10,7 +10,8 @@ Strength of HSS to longitudinal plate wall plastification strength
 * IsTensionHss
 * P_uHss
 * M_uHss
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 * IsApplicableLimitState
 

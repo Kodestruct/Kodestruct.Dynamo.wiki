@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.BasePlate.Shapes.BasePlateChsShape.FromGeometry.Large.png]]
 
-#Base plate supporting a Circular HSS (CHS) column#
+# Base plate supporting a Circular HSS (CHS) column
 Base plate supporting a Circular HSS (CHS) column
-##Input parameters:##
+## Input parameters:
 * B_bp
 * N_bp
 * A_2
@@ -10,7 +10,8 @@ Base plate supporting a Circular HSS (CHS) column
 * fc_prime
 * D
 * Code
-##Output parameters:##
+
+## Output parameters:
 * BasePlateShape
 
 

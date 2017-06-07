@@ -1,11 +1,12 @@
 [[Steel.AISC.Connection.Welded.MinimumWeldSize.Large.png]]
 
-#Weld minimum size#
+# Weld minimum size
 Weld minimum size
-##Input parameters:##
+## Input parameters:
 * WeldType
 * Code
-##Output parameters:##
+
+## Output parameters:
 * w_weld
 
 

@@ -1,6 +1,24 @@
 [[Steel.AISC.FloorVibrations.EffectiveProperties.JoistEffectivePanelWidth.Large.png]]
 
+# Joist effective panel width
+Joist effective panel width
+## Input parameters:
+* fc_prime
+* w_c
+* h_solid
+* h_rib
+* w_r
+* s_r
+* DeckAtBeamCondition
+* L_j
+* I_j
+* S_j
+* L_floor
+* BeamLocation
+* Code
 
+## Output parameters:
+* B_j
 
 
 ***

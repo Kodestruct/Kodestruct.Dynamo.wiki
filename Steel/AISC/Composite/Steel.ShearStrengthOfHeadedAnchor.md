@@ -1,8 +1,8 @@
 [[Steel.AISC.Composite.Anchor.ShearStrengthOfHeadedAnchor.Large.png]]
 
-#Shear strength of headed anchor#
+# Shear strength of headed anchor
 Shear strength of headed  anchor
-##Input parameters:##
+## Input parameters:
 * d_sa
 * R_g
 * R_p
@@ -10,7 +10,8 @@ Shear strength of headed  anchor
 * w_c
 * F_u
 * Code
-##Output parameters:##
+
+## Output parameters:
 * Q_n
 * phiQ_n
 

@@ -1,6 +1,13 @@
 [[Steel.AISC.FloorVibrations.FundamentalFrequency.BeamSystemFrequencyCombined.Large.png]]
 
+# Combined beam-girder system frequency
+Combined beam-girder system frequency
+## Input parameters:
+* Delta_j
+* Delta_g
 
+## Output parameters:
+* f_n
 
 
 ***

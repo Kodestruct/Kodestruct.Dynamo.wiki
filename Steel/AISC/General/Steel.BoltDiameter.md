@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Connection.BoltDiameterSelection.Large.png]]
 
-#Bolt diameter selection#
+# Bolt diameter selection
 Selection of bolt diameter
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * d_b
 
 

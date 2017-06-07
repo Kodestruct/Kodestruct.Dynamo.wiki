@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.HSS.HssTrussConnectionClassificationSelection.Large.png]]
 
-#HSS truss connection classification selection#
+# HSS truss connection classification selection
 HSS truss connection classification selection
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * HssTrussConnectionClassification
 
 

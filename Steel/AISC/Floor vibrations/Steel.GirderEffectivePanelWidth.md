@@ -1,6 +1,20 @@
 [[Steel.AISC.FloorVibrations.EffectiveProperties.GirderEffectivePanelWidth.Large.png]]
 
+# Girder effective panel width
+Girder effective panel width
+## Input parameters:
+* L_g
+* L_j
+* I_g
+* I_j
+* S_j
+* L_floor
+* BeamLocation
+* JoistToGirderConnectionType
+* Code
 
+## Output parameters:
+* B_g
 
 
 ***

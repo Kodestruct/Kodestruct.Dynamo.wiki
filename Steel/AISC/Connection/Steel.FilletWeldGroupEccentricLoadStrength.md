@@ -1,14 +1,15 @@
 [[Steel.AISC.Connection.Welded.FilletWeldGroupEccentricLoadStrength.Large.png]]
 
-#Eccentrically loaded fillet weld group strength#
+# Eccentrically loaded fillet weld group strength
 Eccentrically loaded fillet weld group strength
-##Input parameters:##
+## Input parameters:
 * C_WeldGroup
 * w_weld
 * F_EXX
 * IsLoadOutOfPlane
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

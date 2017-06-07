@@ -1,6 +1,12 @@
 [[Kodestruct.Steel.AISC.FloorVibrations.EffectiveProperties.AdjacentSpanWeightIncreaseTypeSelection.Large.png]]
 
+# Adjacent span weight increase type
+Adjacent span weight increase type
+## Input parameters:
+* 
 
+## Output parameters:
+* AdjacentSpanWeightIncreaseType
 
 
 ***

@@ -1,15 +1,16 @@
 [[Steel.AISC.Connection.Welded.FilletWeldGroupConcentricLoadStrength.Large.png]]
 
-#Concentrically loaded fillet weld group strength#
+# Concentrically loaded fillet weld group strength
 Concentrically loaded fillet weld group strength
-##Input parameters:##
+## Input parameters:
 * WeldGroupPattern
 * l_transv
 * l_longit
 * w_weld
 * F_EXX
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

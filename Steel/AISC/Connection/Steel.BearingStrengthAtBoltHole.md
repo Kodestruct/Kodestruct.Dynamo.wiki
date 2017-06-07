@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.Bolted.BearingStrengthAtBoltHole.Large.png]]
 
-#Bearing strength at bolt hole#
+# Bearing strength at bolt hole
 Bearing strength at bolt hole
-##Input parameters:##
+## Input parameters:
 * BoltHoleType
 * l_c
 * F_u
@@ -12,7 +12,8 @@ Bearing strength at bolt hole
 * BoltHoleDeformationType
 * IsUnstiffenedHollowSection
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_nv
 
 

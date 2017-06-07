@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Tension.ShearLagCaseIdSelection.Large.png]]
 
-#Shear lag case selection#
+# Shear lag case selection
 Selection of case for calculation of shear lag factor
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * ShearLagCaseId
 
 

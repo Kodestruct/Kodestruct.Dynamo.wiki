@@ -1,14 +1,15 @@
 [[Steel.AISC.Connection.SpecialCase.Seated.TriangularSeatStiffenerPlateThicknessToPrecludeBuckling.Large.png]]
 
-#Triangular seat stiffener plate thickness to preclude buckling#
+# Triangular seat stiffener plate thickness to preclude buckling
 Triangular seat stiffener plate thickness to preclude buckling
-##Input parameters:##
+## Input parameters:
 * a_seat
 * b_seat
 * F_y
 * E
 * Code
-##Output parameters:##
+
+## Output parameters:
 * t_p
 
 

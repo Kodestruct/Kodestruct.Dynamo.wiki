@@ -1,8 +1,8 @@
 [[Steel.AISC.Composite.Flexure.PositiveMomentFlexuralStrength.Large.png]]
 
-#Positive moment flexural strength #
+# Positive moment flexural strength 
 Positive moment flexural strength 
-##Input parameters:##
+## Input parameters:
 * Shape
 * b_eff
 * h_solid
@@ -11,7 +11,8 @@ Positive moment flexural strength
 * fc_prime
 * SumQ_n
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiM_n
 
 

@@ -1,6 +1,16 @@
 [[Steel.AISC.FloorVibrations.Acceleration.FloorPredictedAcceleration.Large.png]]
 
+# Floor predicted acceleration
+Floor predicted acceleration
+## Input parameters:
+* f_n
+* W_c
+* beta_floor
+* FloorSeviceOccupancyId
+* Code
 
+## Output parameters:
+* a_g_Ratio
 
 
 ***

@@ -1,13 +1,14 @@
 [[Steel.AISC.Connection.AffectedElements.FlangeLocalBending.Large.png]]
 
-#Concentrated force flange local bending#
+# Concentrated force flange local bending
 Concentrated force flange local bending
-##Input parameters:##
+## Input parameters:
 * F_y
 * t_f
 * l_edge
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

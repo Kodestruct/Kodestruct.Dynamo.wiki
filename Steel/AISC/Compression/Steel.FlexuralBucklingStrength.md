@@ -1,8 +1,8 @@
 [[Steel.AISC.Compression.FlexuralBucklingStrength.Large.png]]
 
-#FlexuralBucklingStrength#
+# FlexuralBucklingStrength
 Flexural buckling strength
-##Input parameters:##
+## Input parameters:
 * Shape
 * L_ex
 * L_ey
@@ -11,7 +11,8 @@ Flexural buckling strength
 * E
 * IsRolledMember
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiP_n
 
 

@@ -1,13 +1,14 @@
 [[Steel.AISC.Connection.SpecialCase.Double angle.WeldStrengthForOutstandingLegsOfBacktoBackAngles.Large.png]]
 
-#Weld strength for outstanding legs of back to back angles#
+# Weld strength for outstanding legs of back to back angles
 Weld strength for outstanding legs of back to back angles
-##Input parameters:##
+## Input parameters:
 * phiR_nWeld
 * L_angle
 * e_angle
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

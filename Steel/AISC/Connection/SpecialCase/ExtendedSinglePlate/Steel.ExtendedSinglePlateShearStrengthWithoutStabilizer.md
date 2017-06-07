@@ -1,14 +1,15 @@
 [[Steel.AISC.Connection.SpecialCase.ExtendedSinglePlate.ExtendedSinglePlateShearStrengthWithoutStabilizer.Large.png]]
 
-#Extended single plate shear strength without stabilizer#
+# Extended single plate shear strength without stabilizer
 Extended single plate shear strength if no stabilizer plates are added
-##Input parameters:##
+## Input parameters:
 * d_pl
 * t_p
 * a_bolts
 * F_y
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

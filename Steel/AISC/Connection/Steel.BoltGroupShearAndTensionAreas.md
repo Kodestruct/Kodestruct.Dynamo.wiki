@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.AffectedElements.BoltGroupShearAndTensionAreas.Large.png]]
 
-#Bolt group shear and tension areas#
+# Bolt group shear and tension areas
 Net and gross shear and tension areas for block shear, shear yielding and shear rupture calculations
-##Input parameters:##
+## Input parameters:
 * ShearAreaCaseId
 * N_BoltRowParallel
 * N_BoltRowPerpendicular
@@ -13,7 +13,8 @@ Net and gross shear and tension areas for block shear, shear yielding and shear 
 * l_edgeParallel
 * l_edgePerpendicular
 * Code
-##Output parameters:##
+
+## Output parameters:
 * A_gv
 * A_nv
 * A_nt

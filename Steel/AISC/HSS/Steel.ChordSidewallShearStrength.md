@@ -1,8 +1,8 @@
 [[Steel.AISC.HSS.Truss.ChordSidewallShearStrength.Large.png]]
 
-#Chord sidewall shear strength#
+# Chord sidewall shear strength
 Chord sidewall shear strength
-##Input parameters:##
+## Input parameters:
 * HssTrussConnectionMemberType
 * HssTrussConnectionClassification
 * MainBranchSection
@@ -19,7 +19,8 @@ Chord sidewall shear strength
 * M_uChord
 * O_v
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiP_nMain
 * phiP_nSec
 * IsApplicableMain

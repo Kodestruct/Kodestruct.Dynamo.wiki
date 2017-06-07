@@ -1,6 +1,16 @@
 [[Steel.AISC.FloorVibrations.EffectiveProperties.CombinedModeEffectiveWeight.Large.png]]
 
+# Combined mode effective weight
+Combined mode effective weight
+## Input parameters:
+* W_j
+* W_g
+* Delta_j
+* Delta_g
+* Code
 
+## Output parameters:
+* W_c
 
 
 ***

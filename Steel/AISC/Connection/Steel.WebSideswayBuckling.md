@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.AffectedElements.WebSideswayBuckling.Large.png]]
 
-#Concentrated force web sidesway buckling #
+# Concentrated force web sidesway buckling 
 Concentrated force web sidesway buckling 
-##Input parameters:##
+## Input parameters:
 * M_u
 * M_y
 * b_f
@@ -11,7 +11,8 @@ Concentrated force web sidesway buckling
 * L_b_flange
 * h_web
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

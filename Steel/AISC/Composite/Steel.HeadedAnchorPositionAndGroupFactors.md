@@ -1,8 +1,8 @@
 [[Steel.AISC.Composite.Anchor.HeadedAnchorPositionAndGroupFactors.Large.png]]
 
-#Headed anchor position and group factors#
+# Headed anchor position and group factors
 Strength of headed stud anchor
-##Input parameters:##
+## Input parameters:
 * HeadedAnchorDeckCondition
 * HeadedAnchorWeldCase
 * N_saRib
@@ -10,7 +10,8 @@ Strength of headed stud anchor
 * h_r
 * w_r
 * Code
-##Output parameters:##
+
+## Output parameters:
 * R_g
 * R_p
 

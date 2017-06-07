@@ -1,15 +1,16 @@
 [[Steel.AISC.Composite.Flexure.BeamEffectiveSlabWidth.Large.png]]
 
-#Beam effective slab width#
+# Beam effective slab width
 Beam effective slab width
-##Input parameters:##
+## Input parameters:
 * L
 * L_centerLeft
 * L_centerRight
 * L_edgeLeft
 * L_edgeRight
 * Code
-##Output parameters:##
+
+## Output parameters:
 * b_eff
 
 

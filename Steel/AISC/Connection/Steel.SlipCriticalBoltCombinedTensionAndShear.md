@@ -1,13 +1,14 @@
 [[Steel.AISC.Connection.Bolted.SlipCriticalBoltCombinedTensionAndShear.Large.png]]
 
-#Slip-critical bolt combined tension and shear#
+# Slip-critical bolt combined tension and shear
 Modified shear strength slip-critical bolt combined tension and shear 
-##Input parameters:##
+## Input parameters:
 * d_b
 * T_u
 * BoltMaterialId
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_nModified
 
 

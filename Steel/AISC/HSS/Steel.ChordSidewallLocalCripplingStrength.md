@@ -1,8 +1,8 @@
 [[Steel.AISC.HSS.Truss.ChordSidewallLocalCripplingStrength.Large.png]]
 
-#Chord sidewall local crippling strength#
+# Chord sidewall local crippling strength
 Chord sidewall local crippling strength
-##Input parameters:##
+## Input parameters:
 * HssTrussConnectionMemberType
 * HssTrussConnectionClassification
 * MainBranchSection
@@ -19,7 +19,8 @@ Chord sidewall local crippling strength
 * M_uChord
 * O_v
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiP_nMain
 * phiP_nSec
 * IsApplicableMain

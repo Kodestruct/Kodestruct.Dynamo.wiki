@@ -1,6 +1,13 @@
 [[Steel.AISC.FloorVibrations.Acceleration.ModalDamping.Large.png]]
 
+# Modal damping
+Modal damping
+## Input parameters:
+* DampingComponents
+* Code
 
+## Output parameters:
+* beta_floor
 
 
 ***

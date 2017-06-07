@@ -1,14 +1,15 @@
 [[Steel.AISC.Connection.BasePlate.MinimumThickness.TensionLoadedBasePlateMinimumThickness.Large.png]]
 
-#Tension loaded base plate minimum thickness#
+# Tension loaded base plate minimum thickness
 Tension loaded base plate minimum thickness
-##Input parameters:##
+## Input parameters:
 * BasePlateShape
 * T_uAnchor
 * x_anchor
 * b_effPlate
 * Code
-##Output parameters:##
+
+## Output parameters:
 * t_min
 
 

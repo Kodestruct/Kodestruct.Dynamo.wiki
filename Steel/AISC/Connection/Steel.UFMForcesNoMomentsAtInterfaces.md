@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.UniformForceMethod.UFMForcesNoMomentsAtInterfaces.Large.png]]
 
-#UFM  forces no moments at interfaces#
+# UFM  forces no moments at interfaces
 Connection interface forces per Uniform Force Method for brace connection.  Case when ideal gusset proportions (for distances alpha and beta) are satisfied and no moments are present at gusset interfaces. 
-##Input parameters:##
+## Input parameters:
 * d_b
 * d_c
 * theta
@@ -14,7 +14,8 @@ Connection interface forces per Uniform Force Method for brace connection.  Case
 * M_d
 * A_ub
 * Code
-##Output parameters:##
+
+## Output parameters:
 * V_uc
 * H_uc
 * V_ub

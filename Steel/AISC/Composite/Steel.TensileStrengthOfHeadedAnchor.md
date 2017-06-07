@@ -1,10 +1,11 @@
 [[Steel.AISC.Composite.Anchor.TensileStrengthOfHeadedAnchor.Large.png]]
 
-#Tensile strength of headed anchor#
+# Tensile strength of headed anchor
 Tensile strength of headed  anchor
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * Q_n
 * phiQ_n
 

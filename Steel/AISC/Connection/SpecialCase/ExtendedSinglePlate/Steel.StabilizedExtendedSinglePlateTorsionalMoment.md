@@ -1,13 +1,14 @@
 [[Steel.AISC.Connection.SpecialCase.ExtendedSinglePlate.StabilizedExtendedSinglePlateTorsionalMoment.Large.png]]
 
-#Stabilized extended single plate torsional moment#
+# Stabilized extended single plate torsional moment
 Extended single plate design moment, to be compared with flexural strength of stabilized single plate
-##Input parameters:##
+## Input parameters:
 * R_u
 * t_w
 * t_p
 * Code
-##Output parameters:##
+
+## Output parameters:
 * M_tu
 
 

@@ -1,14 +1,15 @@
 [[Steel.AISC.Tension.TensileStrength.Large.png]]
 
-#Tensile strength #
+# Tensile strength 
 Member tensile strength 
-##Input parameters:##
+## Input parameters:
 * F_y
 * F_u
 * A_e
 * A_g
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiP_n
 
 

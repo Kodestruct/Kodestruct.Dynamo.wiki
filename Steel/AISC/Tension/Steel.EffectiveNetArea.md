@@ -1,8 +1,8 @@
 [[Steel.AISC.Tension.EffectiveNetArea.Large.png]]
 
-#Effective net area #
+# Effective net area 
 Effective area for tensile strength
-##Input parameters:##
+## Input parameters:
 * ShearLagCaseId
 * U
 * A_n
@@ -11,7 +11,8 @@ Effective area for tensile strength
 * IsPartiallyWeldedWithTransverseWelds
 * IsBoltedSplice
 * Code
-##Output parameters:##
+
+## Output parameters:
 * A_e
 
 

@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.AffectedElements.CopedSectionStrengthInFlexure.Large.png]]
 
-#Coped section strength in flexure#
+# Coped section strength in flexure
 Coped section strength in flexure
-##Input parameters:##
+## Input parameters:
 * d
 * b_f
 * t_f
@@ -13,7 +13,8 @@ Coped section strength in flexure
 * F_u
 * BeamCopeCase
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiM_n
 
 

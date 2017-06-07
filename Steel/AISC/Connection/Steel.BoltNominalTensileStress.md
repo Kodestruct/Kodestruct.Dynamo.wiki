@@ -1,12 +1,13 @@
 [[Steel.AISC.Connection.Bolted.BoltNominalTensileStress.Large.png]]
 
-#Bolt nominal tensile stress#
+# Bolt nominal tensile stress
 Bolt nominal tensile stress from AISC Table J3.2
-##Input parameters:##
+## Input parameters:
 * BoltMaterialId
 * BoltThreadCase
 * Code
-##Output parameters:##
+
+## Output parameters:
 * F_nt
 
 

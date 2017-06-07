@@ -1,8 +1,8 @@
 [[Steel.AISC.HSS.ConcentratedForce.TransversePlate.HssToTransversePlateLocalPunchingStrengthOfPlate.Large.png]]
 
-#HSS to transverse plate connection  local punching of plate#
+# HSS to transverse plate connection  local punching of plate
 Strength of plate welded to cap plate
-##Input parameters:##
+## Input parameters:
 * HssSection
 * PlateSection
 * theta
@@ -12,7 +12,8 @@ Strength of plate welded to cap plate
 * IsTensionHss
 * P_uHss
 * M_uHss
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 * IsApplicableLimitState
 

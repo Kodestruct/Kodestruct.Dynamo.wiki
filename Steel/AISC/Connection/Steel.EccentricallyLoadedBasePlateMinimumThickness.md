@@ -1,15 +1,16 @@
 [[Steel.AISC.Connection.BasePlate.MinimumThickness.EccentricallyLoadedBasePlateMinimumThickness.Large.png]]
 
-#Eccentrically  loaded  base plate minimum thickness#
+# Eccentrically  loaded  base plate minimum thickness
 Eccentrically  loaded  base plate minimum thickness
-##Input parameters:##
+## Input parameters:
 * BasePlateShape
 * P_u
 * M_u
 * BendingAxis
 * f_anchor
 * Code
-##Output parameters:##
+
+## Output parameters:
 * t_min
 
 

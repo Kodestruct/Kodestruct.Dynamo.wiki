@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Connection.StressDistributionSelection.Large.png]]
 
-#Stress distribution selection#
+# Stress distribution selection
 Stress distribution selection
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * StressDistibutionType
 
 

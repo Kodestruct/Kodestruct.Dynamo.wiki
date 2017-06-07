@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.Bolted.MinimumPlateThicknessEffectsOfPryingAction.Large.png]]
 
-#Prying action minimum plate thickness#
+# Prying action minimum plate thickness
 Prying action minimum plate thickness
-##Input parameters:##
+## Input parameters:
 * d_b
 * d_hole
 * T_bolt
@@ -12,7 +12,8 @@ Prying action minimum plate thickness
 * B_bolt
 * F_u
 * Code
-##Output parameters:##
+
+## Output parameters:
 * t_min
 
 

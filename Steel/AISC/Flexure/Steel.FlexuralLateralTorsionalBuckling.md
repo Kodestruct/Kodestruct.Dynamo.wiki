@@ -1,8 +1,8 @@
 [[Steel.AISC.Flexure.FlexuralLateralTorsionalBuckling.Large.png]]
 
-#Flexural lateral-torsional buckling#
+# Flexural lateral-torsional buckling
 Flexural lateral-torsional buckling
-##Input parameters:##
+## Input parameters:
 * Shape
 * BendingAxis
 * FlexuralCompressionLocation
@@ -13,7 +13,8 @@ Flexural lateral-torsional buckling
 * FlexuralBracingCase
 * IsRolledMember
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiM_n
 * IsApplicableLimitState
 

@@ -1,12 +1,13 @@
 [[Steel.AISC.Connection.BasePlate.MinimumThickness.ConcentricallyLoadedBasePlateMinimumThickness.Large.png]]
 
-#Concentrically loaded  base plate minimum thickness#
+# Concentrically loaded  base plate minimum thickness
 Concentrically loaded  base plate minimum thickness
-##Input parameters:##
+## Input parameters:
 * BasePlateShape
 * P_u
 * Code
-##Output parameters:##
+
+## Output parameters:
 * t_min
 
 

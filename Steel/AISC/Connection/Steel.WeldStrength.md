@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.Welded.WeldStrength.Large.png]]
 
-#Weld strength#
+# Weld strength
 Weld strength
-##Input parameters:##
+## Input parameters:
 * F_y
 * F_u
 * l_weld
@@ -14,7 +14,8 @@ Weld strength
 * theta
 * IgnoreBaseMetalChecks
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

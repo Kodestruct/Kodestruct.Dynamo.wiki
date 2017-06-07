@@ -1,8 +1,8 @@
 [[Steel.AISC.HSS.ConcentratedForce.CapPlate.HssCapPlateLocalYieldingOrCripplingOfHss.Large.png]]
 
-#HSS cap plate connection strength#
+# HSS cap plate connection strength
 Strength of plate welded to cap plate
-##Input parameters:##
+## Input parameters:
 * HssSection
 * PlateSection
 * t_pCap
@@ -11,7 +11,8 @@ Strength of plate welded to cap plate
 * IsTensionHss
 * P_uHss
 * M_uHss
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 * IsApplicableLimitState
 

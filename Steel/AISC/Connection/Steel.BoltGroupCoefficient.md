@@ -1,14 +1,15 @@
 [[Steel.AISC.Connection.Bolted.BoltGroupCoefficient.Large.png]]
 
-#Eccentrically loaded bolt group coefficient#
+# Eccentrically loaded bolt group coefficient
 Eccentrically loaded bolt group coefficient
-##Input parameters:##
+## Input parameters:
 * N_rows
 * N_cols
 * e_group
 * theta
 * Code
-##Output parameters:##
+
+## Output parameters:
 * C_BoltGroup
 * C_prime
 

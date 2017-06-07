@@ -1,10 +1,11 @@
 [[Steel.AISC.Composite.Sections.CompositeSectionGeneral.FromShape.Large.png]]
 
-#Composite steel general shape#
+# Composite steel general shape
 Composite steel general shape
-##Input parameters:##
+## Input parameters:
 * Shape
-##Output parameters:##
+
+## Output parameters:
 * CompositeSectionGeneral
 
 

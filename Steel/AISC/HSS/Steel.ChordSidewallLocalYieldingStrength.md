@@ -1,8 +1,8 @@
 [[Steel.AISC.HSS.Truss.ChordSidewallLocalYieldingStrength.Large.png]]
 
-#Chord sidewall local yielding strength#
+# Chord sidewall local yielding strength
 Chord sidewall local yielding strength
-##Input parameters:##
+## Input parameters:
 * HssTrussConnectionMemberType
 * HssTrussConnectionClassification
 * MainBranchSection
@@ -19,7 +19,8 @@ Chord sidewall local yielding strength
 * M_uChord
 * O_v
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiP_nMain
 * phiP_nSec
 * IsApplicableMain

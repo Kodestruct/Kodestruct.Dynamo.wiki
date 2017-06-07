@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Connection.AffectedElements.BeamCopeCaseSelection.Large.png]]
 
-#Beam cope case selection#
+# Beam cope case selection
 Beam cope case selection
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * BeamCopeCase
 
 

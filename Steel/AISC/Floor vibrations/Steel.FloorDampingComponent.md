@@ -1,6 +1,12 @@
 [[Kodestruct.Steel.AISC.FloorVibrations.Acceleration.FloorDampingComponentSelection.Large.png]]
 
+# Floor damping component selection
+Floor damping component selection
+## Input parameters:
+* 
 
+## Output parameters:
+* FloorDampingComponent
 
 
 ***

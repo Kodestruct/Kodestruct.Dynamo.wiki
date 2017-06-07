@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Connection.BoltFillerCaseSelection.Large.png]]
 
-#Bolt filler case selection#
+# Bolt filler case selection
 Bolt filler case selection
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * BoltFillerCase
 
 

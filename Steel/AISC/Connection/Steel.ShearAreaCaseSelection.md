@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Connection.ShearAreaCaseSelection.Large.png]]
 
-#Shear area case selection#
+# Shear area case selection
 Case selection for shear area calculations in affected elements in connections (block shear, shear yielding, shear rupture).
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * ShearAreaCaseId
 
 

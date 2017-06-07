@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.AffectedElements.WebPanelZoneShear.Large.png]]
 
-#Concentrated force web panel zone shear#
+# Concentrated force web panel zone shear
 Concentrated force web panel zone shear
-##Input parameters:##
+## Input parameters:
 * t_w
 * t_cf
 * b_cf
@@ -13,7 +13,8 @@ Concentrated force web panel zone shear
 * A_g
 * PanelDeformationConsideredInAnalysis
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

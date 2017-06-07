@@ -1,6 +1,16 @@
 [[Steel.AISC.FloorVibrations.EffectiveProperties.GirderModeEffectiveWeight.Large.png]]
 
+# Girder mode effective weight
+Girder mode effective weight
+## Input parameters:
+* w_g
+* B_g
+* L_g
+* L_jAverage
+* Code
 
+## Output parameters:
+* W_g
 
 
 ***

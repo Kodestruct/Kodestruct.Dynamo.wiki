@@ -1,14 +1,15 @@
 [[Steel.AISC.Connection.AffectedElements.ConnectedElementStrengthInTension.Large.png]]
 
-#Connected element strength in tension #
+# Connected element strength in tension 
 Connected element strength in tension 
-##Input parameters:##
+## Input parameters:
 * A_g
 * F_y
 * F_u
 * A_e
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

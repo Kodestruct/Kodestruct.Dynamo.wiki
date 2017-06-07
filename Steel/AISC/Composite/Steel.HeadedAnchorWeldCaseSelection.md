@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Composite.Anchor.HeadedAnchorWeldCaseSelection.Large.png]]
 
-#Headed anchor weld case selection#
+# Headed anchor weld case selection
 Strength of headed stud anchor
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * HeadedAnchorWeldCase
 
 

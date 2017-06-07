@@ -1,15 +1,16 @@
 [[Steel.AISC.Connection.SpecialCase.Seated.TriangularSeatStiffenerStrength.Large.png]]
 
-#Triangular seat stiffener strength#
+# Triangular seat stiffener strength
 Triangular seat stiffener strength
-##Input parameters:##
+## Input parameters:
 * a_seat
 * b_seat
 * t_p
 * F_y
 * E
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiN_n
 * phiV_n
 * phiM_n

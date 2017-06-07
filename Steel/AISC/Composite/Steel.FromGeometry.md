@@ -1,15 +1,16 @@
 [[Steel.AISC.Composite.Sections.CompositeSectionI.FromGeometry.Large.png]]
 
-#Composite steel I shape from shape from geometry#
+# Composite steel I shape from shape from geometry
 Composite steel I shape from shape from geometry
-##Input parameters:##
+## Input parameters:
 * d
 *   b_f
 *   t_f
 *   t_w
 *   k
 * Code
-##Output parameters:##
+
+## Output parameters:
 * CompositeSectionI
 
 

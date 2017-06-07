@@ -1,8 +1,8 @@
 [[Steel.AISC.Shear.ShearStrengthNonCircular.Large.png]]
 
-#Shear strength noncircular member#
+# Shear strength noncircular member
 Shear strength noncircular member
-##Input parameters:##
+## Input parameters:
 * ShearCase
 * F_y
 * t_w
@@ -10,7 +10,8 @@ Shear strength noncircular member
 * a_s
 * E
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiV_n
 
 

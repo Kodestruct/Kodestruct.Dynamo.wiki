@@ -1,11 +1,12 @@
 [[Steel.AISC.Connection.AffectedElements.MinimumThicknessOfMaterialSupportingFilletWeld.Large.png]]
 
-#Minimum thickness of material supporting fillet weld#
+# Minimum thickness of material supporting fillet weld
 Gusset plate effective compression length
-##Input parameters:##
+## Input parameters:
 * w_weld
 * Code
-##Output parameters:##
+
+## Output parameters:
 * t_min
 
 

@@ -1,8 +1,8 @@
 [[Steel.AISC.HSS.Truss.ChordWallPlastificationStrength.Large.png]]
 
-#Chord wall plastification strength#
+# Chord wall plastification strength
 Chord wall plastification strength
-##Input parameters:##
+## Input parameters:
 * HssTrussConnectionMemberType
 * HssTrussConnectionClassification
 * MainBranchSection
@@ -19,7 +19,8 @@ Chord wall plastification strength
 * M_uChord
 * O_v
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiP_nMain
 * phiP_nSec
 * IsApplicableMain

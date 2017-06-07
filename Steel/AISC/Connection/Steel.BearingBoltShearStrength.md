@@ -1,15 +1,16 @@
 [[Steel.AISC.Connection.Bolted.BearingBoltShearStrength.Large.png]]
 
-#Bearing bolt shear strength#
+# Bearing bolt shear strength
 Bearing bolt shear strength
-##Input parameters:##
+## Input parameters:
 * d_b
 * BoltMaterialId
 * BoltThreadCase
 * NumberShearPlanes
 * IsEndLoadedConnectionWithLengthEfect
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_nv
 
 

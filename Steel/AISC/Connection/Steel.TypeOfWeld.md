@@ -1,10 +1,11 @@
 [[Kodestruct.Steel.AISC.Connection.WeldTypeSelection.Large.png]]
 
-#Weld type selection#
+# Weld type selection
 Weld type selection
-##Input parameters:##
+## Input parameters:
 * 
-##Output parameters:##
+
+## Output parameters:
 * WeldType
 
 

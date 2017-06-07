@@ -1,8 +1,8 @@
 [[Steel.AISC.Tension.ShearLagFactor.Large.png]]
 
-#Shear lag factor#
+# Shear lag factor
 Shear lag factor
-##Input parameters:##
+## Input parameters:
 * ShearLagCaseId
 * x_bar
 * b_plate
@@ -10,7 +10,8 @@ Shear lag factor
 * B
 * H
 * Code
-##Output parameters:##
+
+## Output parameters:
 * U
 
 

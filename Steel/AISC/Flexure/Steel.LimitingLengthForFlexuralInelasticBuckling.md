@@ -1,8 +1,8 @@
 [[Steel.AISC.Flexure.LimitingLengthForFlexuralInelasticBuckling.Large.png]]
 
-#Limiting length for flexural inelastic buckling#
+# Limiting length for flexural inelastic buckling
 Limiting length for flexural inelastic buckling
-##Input parameters:##
+## Input parameters:
 * Shape
 * BendingAxis
 * FlexuralCompressionLocation
@@ -10,7 +10,8 @@ Limiting length for flexural inelastic buckling
 * E
 * IsRolledMember
 * Code
-##Output parameters:##
+
+## Output parameters:
 * L_p
 * IsApplicableLimitState
 

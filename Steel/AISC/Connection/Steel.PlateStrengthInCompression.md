@@ -1,14 +1,15 @@
 [[Steel.AISC.Connection.AffectedElements.PlateStrengthInCompression.Large.png]]
 
-#Plate strength in compression #
+# Plate strength in compression 
 Connected element strength in compression 
-##Input parameters:##
+## Input parameters:
 * F_y
 * KL
 * b
 * t
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiR_n
 
 

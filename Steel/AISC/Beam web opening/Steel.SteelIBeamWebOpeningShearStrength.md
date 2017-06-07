@@ -1,6 +1,19 @@
 [[Steel.AISC.Connection.BeamWebOpening.SteelIBeamWebOpeningShearStrength.Large.png]]
 
+# Steel I-Beam web opening shear strength
+Steel I-Beam web opening shear strength
+## Input parameters:
+* IShape
+* F_y
+* a_o
+* h_op
+* e_op
+* t_r
+* b_r
+* IsSingleSideReinforcement
 
+## Output parameters:
+* phiV_n
 
 
 ***

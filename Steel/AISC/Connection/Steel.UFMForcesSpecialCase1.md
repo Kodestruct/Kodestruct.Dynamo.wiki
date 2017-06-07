@@ -1,8 +1,8 @@
 [[Steel.AISC.Connection.UniformForceMethod.UFMForcesSpecialCase1.Large.png]]
 
-#UFM forces special case 1#
+# UFM forces special case 1
 Connection interface forces per Uniform Force Method for brace connection.  Non concentric connection case, when when the line of brace force goes through point with coordinate offsets x_brace, y_brace.
-##Input parameters:##
+## Input parameters:
 * d_b
 * d_c
 * theta
@@ -20,7 +20,8 @@ Connection interface forces per Uniform Force Method for brace connection.  Non 
 * M_d
 * A_ub
 * Code
-##Output parameters:##
+
+## Output parameters:
 * V_uc
 * H_uc
 * V_ub
