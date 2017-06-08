@@ -1,4 +1,4 @@
-[[SteelAISCGeneralMaterialPropertiesMaterialMechanicalPropertiesLarge.png]]
+[[/images/Icons/Steel/UI/SteelAISCGeneralMaterialPropertiesMaterialMechanicalPropertiesLarge.png]]
 
 # Material mechanical properties
 Yield and ultimate stress for slected steel material as well as modulus of elasticity and shear modulus
