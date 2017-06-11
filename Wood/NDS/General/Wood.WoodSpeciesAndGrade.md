@@ -1,4 +1,4 @@
-[[/images/Icons/Wood/UI/KodestructWoodNDSGeneralWoodSpeciesAndGradeSelectionLarge.png ]]
+[[/images/Icons/Wood/UI/KodestructWoodNDSGeneralWoodSpeciesSelectionLarge.png ]]
 
 # Wood species
 Wood species
