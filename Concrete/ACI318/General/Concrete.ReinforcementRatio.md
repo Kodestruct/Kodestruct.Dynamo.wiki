@@ -1,12 +1,13 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318GeneralGeneralReinforcementRatioLarge.png ]]
 
-#Reinforcement ratio#
+# Reinforcement ratio# 
 Reinforcement ratio
-##Input parameters:##
+## Input parameters:
 * A_s
 * b
 * d
-##Output parameters:##
+
+## Output parameters:
 * rho
 * rho_Percent
 

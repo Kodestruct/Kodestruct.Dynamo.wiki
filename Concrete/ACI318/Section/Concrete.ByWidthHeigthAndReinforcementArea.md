@@ -1,8 +1,8 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionSectionTypesRectangularSectionSinglyReinforcedByWidthHeigthAndReinforcementAreaLarge.png ]]
 
-#Rectangular section singly reinforced#
+# Rectangular section singly reinforced# 
 Rectangular section singly reinforced
-##Input parameters:##
+## Input parameters:
 * b
 * h
 * A_s1
@@ -10,7 +10,8 @@ Rectangular section singly reinforced
 * c_cntr1
 * c_cntr2
 * ConcreteMaterial
-##Output parameters:##
+
+## Output parameters:
 * ConcreteSection
 
 

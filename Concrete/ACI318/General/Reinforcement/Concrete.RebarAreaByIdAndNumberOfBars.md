@@ -1,11 +1,12 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318GeneralReinforcementSizeAreaAndPropertiesRebarAreaByIdAndNumberOfBarsLarge.png ]]
 
-#Rebar area by Id and number of bars#
+# Rebar area by Id and number of bars# 
 Rebar area by number of bars
-##Input parameters:##
+## Input parameters:
 * RebarSizeId
 * N_bars
-##Output parameters:##
+
+## Output parameters:
 * A_s
 
 

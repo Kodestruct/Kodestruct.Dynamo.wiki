@@ -1,14 +1,15 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionFlexureAndAxialForceMaximumCompressiveStrengthLarge.png ]]
 
-#Maximum compressive strength#
+# Maximum compressive strength# 
 Maximum compressive strength
-##Input parameters:##
+## Input parameters:
 * ConcreteSection
 * ConfinementReinforcementType
 * FlexuralCompressionFiberLocation
 * IsPrestressed
 * Code
-##Output parameters:##
+
+## Output parameters:
 * phiP_o
 
 

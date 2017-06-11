@@ -1,8 +1,8 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionSectionRectangularSectionDoublyReinforcedLarge.png ]]
 
-#Rectangular section doubly reinforced#
+# Rectangular section doubly reinforced# 
 Rectangular section doubly reinforced
-##Input parameters:##
+## Input parameters:
 * b
 * h
 * A_s1
@@ -14,7 +14,8 @@ Rectangular section doubly reinforced
 * c_cntr_prime1
 * c_cntr_prime2
 * ConcreteMaterial
-##Output parameters:##
+
+## Output parameters:
 * ConcreteSection
 
 

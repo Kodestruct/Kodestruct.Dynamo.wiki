@@ -1,15 +1,16 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionSectionTypesBoundaryZoneByRebarSizeAndSpacingLarge.png ]]
 
-#Boundary zone by RebarSize and Spacing#
+# Boundary zone by RebarSize and Spacing# 
 Boundary zone by RebarSize and Spacing
-##Input parameters:##
+## Input parameters:
 * N_curtains
 * N_Bar_Rows
 * RebarSizeId
 * s
 * c_cntrEdge
 * c_cntrInterior
-##Output parameters:##
+
+## Output parameters:
 * BoundaryZone
 
 

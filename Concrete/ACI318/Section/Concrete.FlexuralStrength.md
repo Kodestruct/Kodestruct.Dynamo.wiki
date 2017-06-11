@@ -1,12 +1,13 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionFlexureAndAxialForceFlexuralStrengthLarge.png ]]
 
-#Flexural strength#
+# Flexural strength# 
 Flexural strength
-##Input parameters:##
+## Input parameters:
 * ConcreteSection
 * FlexuralCompressionFiberLocation
 * ConfinementReinforcementType
-##Output parameters:##
+
+## Output parameters:
 * phiM_n
 * a
 * c

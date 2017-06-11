@@ -1,8 +1,8 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318DetailsDevelopmentLengthStraightBarTensionDevelopmentLengthDetailedLarge.png ]]
 
-#Tension development length (detailed)#
+# Tension development length (detailed)# 
 Tension development length (detailed)
-##Input parameters:##
+## Input parameters:
 * ConcreteMaterial
 * d_b
 * RebarMaterial
@@ -14,7 +14,8 @@ Tension development length (detailed)
 * A_tr
 * s_tr
 * n
-##Output parameters:##
+
+## Output parameters:
 * l_d
 
 

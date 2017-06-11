@@ -1,8 +1,8 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionSectionTypesShear wallByWallGeometryAndBoundaryZonesLarge.png ]]
 
-#Shear wall#
+# Shear wall# 
 Rectangular section singly reinforced
-##Input parameters:##
+## Input parameters:
 * h_total
 * t_w
 * RebarSizeId
@@ -13,7 +13,8 @@ Rectangular section singly reinforced
 * BoundaryZoneBottom
 * ConcreteMaterial
 * LongitudinalRebarMaterial
-##Output parameters:##
+
+## Output parameters:
 * ShearWallSection
 
 

@@ -1,8 +1,8 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318DetailsDevelopmentLengthStandardHookTensionDevelopmentLengthDetailedLarge.png ]]
 
-#Standard hook tension development length (detailed)#
+# Standard hook tension development length (detailed)# 
 Standard hook tension development length
-##Input parameters:##
+## Input parameters:
 * ConcreteMaterial
 * d_b
 * RebarMaterial
@@ -12,7 +12,8 @@ Standard hook tension development length
 * c_side
 * c_extension
 * EnclosingRebarDirection
-##Output parameters:##
+
+## Output parameters:
 * l_dh
 
 

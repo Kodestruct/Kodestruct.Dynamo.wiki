@@ -1,8 +1,8 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318DetailsLapSpliceStraightBarTensionLapSpliceLengthDetailedLarge.png ]]
 
-#Tension lap splice length (detailed)#
+# Tension lap splice length (detailed)# 
 Tension lap splice length (detailed)
-##Input parameters:##
+## Input parameters:
 * ConcreteMaterial
 * d_b
 * RebarMaterial
@@ -15,7 +15,8 @@ Tension lap splice length (detailed)
 * A_tr
 * s_tr
 * n
-##Output parameters:##
+
+## Output parameters:
 * l_st
 
 

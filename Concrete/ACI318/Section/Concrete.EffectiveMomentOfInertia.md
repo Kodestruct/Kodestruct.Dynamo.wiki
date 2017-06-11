@@ -1,13 +1,14 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionFlexureAndAxialForceEffectiveMomentOfInertiaLarge.png ]]
 
-#Effective moment of inertia#
+# Effective moment of inertia# 
 Effective moment of inertia
-##Input parameters:##
+## Input parameters:
 * I_cr
 * I_g
 * M_cr
 * M_a
-##Output parameters:##
+
+## Output parameters:
 * 
 
 

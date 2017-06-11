@@ -1,10 +1,11 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318GeneralReinforcementRebarMaterialRebarMaterialLarge.png ]]
 
-#Rebar material by yield stress#
+# Rebar material by yield stress# 
 Rebar material by yield stress
-##Input parameters:##
+## Input parameters:
 * f_y
-##Output parameters:##
+
+## Output parameters:
 * RebarMaterial
 
 

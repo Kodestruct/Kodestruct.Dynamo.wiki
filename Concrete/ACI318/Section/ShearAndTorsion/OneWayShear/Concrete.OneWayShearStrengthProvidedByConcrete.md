@@ -1,8 +1,8 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionOneWayShearNonPrestressedOneWayShearStrengthProvidedByConcreteLarge.png ]]
 
-#One way  shear strength provided by concrete#
+# One way  shear strength provided by concrete# 
 One way  shear strength provided by concrete
-##Input parameters:##
+## Input parameters:
 * b_w
 * d
 * N_u
@@ -10,7 +10,8 @@ One way  shear strength provided by concrete
 * rho_w
 * M_u
 * V_u
-##Output parameters:##
+
+## Output parameters:
 * phiV_c
 
 

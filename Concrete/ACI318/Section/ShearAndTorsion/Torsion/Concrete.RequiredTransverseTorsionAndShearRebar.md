@@ -1,15 +1,16 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionTorsionTorsionRequiredTransverseTorsionAndShearRebarLarge.png ]]
 
-#Required transverse torsion rebar#
+# Required transverse torsion rebar# 
 Required transverse torsion rebar
-##Input parameters:##
+## Input parameters:
 * ConcreteSection
 * T_u
 * RebarMaterial
 * c_transv_ctr
 * s
 * Code
-##Output parameters:##
+
+## Output parameters:
 * A_v
 
 

@@ -1,8 +1,8 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearFrictionShearFrictionShearFrictionStrengthLarge.png ]]
 
-#Shear friction strength#
+# Shear friction strength# 
 Shear friction strength
-##Input parameters:##
+## Input parameters:
 * ShearFrictionSurfaceTypeId
 * ConcreteMaterial
 * A_c
@@ -10,7 +10,8 @@ Shear friction strength
 * A_v
 * alpha
 * F_comp
-##Output parameters:##
+
+## Output parameters:
 * phiV_n
 
 

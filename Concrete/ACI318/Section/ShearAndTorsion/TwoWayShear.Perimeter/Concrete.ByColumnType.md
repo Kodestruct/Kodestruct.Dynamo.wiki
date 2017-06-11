@@ -1,8 +1,8 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionTwoWayShearPerimeterPunchingShearPerimeterByColumnTypeLarge.png ]]
 
-#Shear perimeter by type#
+# Shear perimeter by type# 
 Shear perimeter by type
-##Input parameters:##
+## Input parameters:
 * ShearPerimeterConfigurationType
 * c_x
 * c_y
@@ -10,7 +10,8 @@ Shear perimeter by type
 * b_xCant
 * b_yCant
 * ColumnCenter
-##Output parameters:##
+
+## Output parameters:
 * PunchingShearPerimeter
 
 

@@ -1,15 +1,16 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionTwoWayShearStressesTwoWayShearStrengthProvidedByReinforcedSectionLarge.png ]]
 
-#Two-way shear strength provided by reinforced concrete#
+# Two-way shear strength provided by reinforced concrete# 
 Two-way shear strength provided by unreinforced concrete
-##Input parameters:##
+## Input parameters:
 * PunchingShearPerimeter
 * ConcreteMaterial
 * RebarMaterial
 * A_v
 * s
 * PunchingReinforcementType
-##Output parameters:##
+
+## Output parameters:
 * phi_v_n
 
 

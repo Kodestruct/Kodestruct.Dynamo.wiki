@@ -1,10 +1,11 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318GeneralReinforcementSizeAreaAndPropertiesBarAreaAndDiameterLarge.png ]]
 
-#Bar area and diameter#
+# Bar area and diameter# 
 Bar area and diameter
-##Input parameters:##
+## Input parameters:
 * RebarSizeId
-##Output parameters:##
+
+## Output parameters:
 * A_b
 * d_b
 

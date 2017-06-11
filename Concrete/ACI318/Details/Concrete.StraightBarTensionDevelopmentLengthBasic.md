@@ -1,8 +1,8 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318DetailsDevelopmentLengthStraightBarTensionDevelopmentLengthBasicLarge.png ]]
 
-#Tension development length (basic)#
+# Tension development length (basic)# 
 Tension development length (basic)
-##Input parameters:##
+## Input parameters:
 * ConcreteMaterial
 * d_b
 * RebarMaterial
@@ -11,7 +11,8 @@ Tension development length (basic)
 * ExcessRebarRatio
 * MeetsRebarSpacingAndEdgeDistance
 * HasMinimumTransverseReinforcement
-##Output parameters:##
+
+## Output parameters:
 * l_d
 
 

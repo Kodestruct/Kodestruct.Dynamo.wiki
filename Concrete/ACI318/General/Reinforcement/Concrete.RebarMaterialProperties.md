@@ -1,10 +1,11 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318GeneralReinforcementSizeAreaAndPropertiesRebarMaterialPropertiesLarge.png ]]
 
-#Rebar material properties#
+# Rebar material properties# 
 Rebar material properties
-##Input parameters:##
+## Input parameters:
 * RebarSpecificationId
-##Output parameters:##
+
+## Output parameters:
 * f_y
 
 

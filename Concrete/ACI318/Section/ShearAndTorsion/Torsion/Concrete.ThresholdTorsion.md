@@ -1,14 +1,15 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionTorsionTorsionThresholdTorsionLarge.png ]]
 
-#Treshold torsion#
+# Treshold torsion# 
 Treshold torsion
-##Input parameters:##
+## Input parameters:
 * ConcreteSection
 * N_u
 * c_transv_ctr
 * IsPrestressed
 * Code
-##Output parameters:##
+
+## Output parameters:
 * T_th
 
 

@@ -1,14 +1,15 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionTwoWayShearStressesTwoWayShearStressFromMomentAndShearLarge.png ]]
 
-#Two way shear stress from moment and shear#
+# Two way shear stress from moment and shear# 
 Two way shear stress from moment
-##Input parameters:##
+## Input parameters:
 * M_ux
 * M_uy
 * PunchingShearPerimeter
 * PunchingPerimeterConfiguration
 * AllowShearRedistribution
-##Output parameters:##
+
+## Output parameters:
 * v_uMomentMax
 * v_uMomentMin
 * gamma_vx

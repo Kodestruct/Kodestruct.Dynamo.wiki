@@ -1,8 +1,8 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionTorsionTorsionMaximumTorsionalAndShearStrengthInteractionLarge.png ]]
 
-#Maximum torsional and shear strength interaction#
+# Maximum torsional and shear strength interaction# 
 Maximum torsional and shear strength interaction
-##Input parameters:##
+## Input parameters:
 * ConcreteSection
 * c_transv_ctr
 * V_u
@@ -12,7 +12,8 @@ Maximum torsional and shear strength interaction
 * d
 * IsPrestressed
 * Code
-##Output parameters:##
+
+## Output parameters:
 * InteractionRatio
 
 

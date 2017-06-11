@@ -1,13 +1,14 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionFlexureAndAxialForceMinimumTransverseRebarAreaShearLarge.png ]]
 
-#Minimum beam transverse rebar area for shear#
+# Minimum beam transverse rebar area for shear# 
 Minimum beam transverse rebar area for shear
-##Input parameters:##
+## Input parameters:
 * b_w
 * d
 * f_c_prime
 * f_y
-##Output parameters:##
+
+## Output parameters:
 * A_v_min
 
 

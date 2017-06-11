@@ -1,12 +1,13 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318DetailsCoverBarClearCoverLarge.png ]]
 
-#Bar clear cover#
+# Bar clear cover# 
 Bar clear cover
-##Input parameters:##
+## Input parameters:
 * CoverCaseId
 * RebarSizeId
 * CheckBarDiameter
-##Output parameters:##
+
+## Output parameters:
 * c_c
 
 

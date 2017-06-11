@@ -1,10 +1,11 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318GeneralConcreteConcreteMaterialByStrengthAndWeightTypeLarge.png ]]
 
-#Concrete material by strength and weight type#
+# Concrete material by strength and weight type# 
 Rebar material
-##Input parameters:##
+## Input parameters:
 * RebarSpecificationId
-##Output parameters:##
+
+## Output parameters:
 * ConcreteMaterial
 
 

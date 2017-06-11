@@ -1,11 +1,12 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionFlexureAndAxialForceCrackedMomentOfInertiaLarge.png ]]
 
-#Cracked moment of inertia#
+# Cracked moment of inertia# 
 Cracked moment of inertia
-##Input parameters:##
+## Input parameters:
 * ConcreteSection
 * FlexuralCompressionFiberLocation
-##Output parameters:##
+
+## Output parameters:
 * I_cr
 
 

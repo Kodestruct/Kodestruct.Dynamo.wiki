@@ -1,11 +1,12 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionTwoWayShearPerimeterPunchingShearPerimeterByLineGeometryLarge.png ]]
 
-#Shear perimeter from lines#
+# Shear perimeter from lines# 
 Shear perimeter from lines
-##Input parameters:##
+## Input parameters:
 * ShearPerimeterConfigurationType
 * PerimeterLines
-##Output parameters:##
+
+## Output parameters:
 * PunchingShearPerimeter
 
 

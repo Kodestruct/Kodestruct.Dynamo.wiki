@@ -1,13 +1,14 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318DetailsDevelopmentLengthCompressionDevelopmentLengthBasicLarge.png ]]
 
-#Compression development length (basic)#
+# Compression development length (basic)# 
 Compression development length Basic
-##Input parameters:##
+## Input parameters:
 * ConcreteMaterial
 * d_b
 * RebarMaterial
 * HasConfiningReinforcement
-##Output parameters:##
+
+## Output parameters:
 * l_dc
 
 

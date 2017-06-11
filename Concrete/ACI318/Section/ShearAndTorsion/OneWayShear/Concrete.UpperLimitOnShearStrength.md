@@ -1,14 +1,15 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionOneWayShearNonPrestressedUpperLimitOnShearStrengthLarge.png ]]
 
-#Upper limint on one way shear strength#
+# Upper limint on one way shear strength# 
 Maximum one way shear strength interaction
-##Input parameters:##
+## Input parameters:
 * ConcreteMaterial
 * b_w
 * d
 * phiV_c
 * Code
-##Output parameters:##
+
+## Output parameters:
 * InteractionRatio
 
 

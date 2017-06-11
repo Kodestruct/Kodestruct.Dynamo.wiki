@@ -1,13 +1,14 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionOneWayShearNonPrestressedOneWayShearStrengthProvidedByRebarLarge.png ]]
 
-#One way  shear strength provided by rebar#
+# One way  shear strength provided by rebar# 
 One way  shear strength provided by rebar
-##Input parameters:##
+## Input parameters:
 * A_v
 * f_yt
 * d
 * s
-##Output parameters:##
+
+## Output parameters:
 * phiV_s
 
 

@@ -1,10 +1,11 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318GeneralReinforcementRebarMaterialByRebarSpecificationIdLarge.png ]]
 
-#Rebar material#
+# Rebar material# 
 Rebar material
-##Input parameters:##
+## Input parameters:
 * RebarSpecificationId
-##Output parameters:##
+
+## Output parameters:
 * RebarMaterial
 
 

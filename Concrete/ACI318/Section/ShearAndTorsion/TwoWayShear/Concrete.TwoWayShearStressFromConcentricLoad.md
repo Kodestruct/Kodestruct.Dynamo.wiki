@@ -1,11 +1,12 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionTwoWayShearStressesTwoWayShearStressFromConcentricLoadLarge.png ]]
 
-#Two way shear  stress from concentric  load#
+# Two way shear  stress from concentric  load# 
 Two way shear  stress from concentric  load
-##Input parameters:##
+## Input parameters:
 * V_u
 * PunchingShearPerimeter
-##Output parameters:##
+
+## Output parameters:
 * v_u
 
 
