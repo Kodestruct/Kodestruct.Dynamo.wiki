@@ -3,5 +3,5 @@
 1. [[Structural Steel|Steel]]
 1. [[Reinforced Concrete|Concrete]]
 1. [[General|General]]
-1. [[Wood|Wood nodes]]
+1. [[Wood nodes|Wood nodes]]
 1. [[Aluminum|Aluminum]]
