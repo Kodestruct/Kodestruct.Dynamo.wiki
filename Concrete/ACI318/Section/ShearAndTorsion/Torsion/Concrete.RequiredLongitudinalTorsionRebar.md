@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionTorsionTorsionRequiredLongitudinalTorsionRebarLarge.png ]]
 
-# Required longitudinal torsion rebar# 
+# Required longitudinal torsion rebar
 Required longitudinal torsion rebar
 ## Input parameters:
 * ConcreteSection

@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionTorsionTorsionMaximumTorsionalAndShearStrengthInteractionLarge.png ]]
 
-# Maximum torsional and shear strength interaction# 
+# Maximum torsional and shear strength interaction
 Maximum torsional and shear strength interaction
 ## Input parameters:
 * ConcreteSection

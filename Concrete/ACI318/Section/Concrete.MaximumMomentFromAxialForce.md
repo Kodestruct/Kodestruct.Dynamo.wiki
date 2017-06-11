@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionFlexureAndAxialForceMaximumMomentFromAxialForceLarge.png ]]
 
-# Moment strength with axial force# 
+# Moment strength with axial force
 Moment strength with axial force
 ## Input parameters:
 * P_u

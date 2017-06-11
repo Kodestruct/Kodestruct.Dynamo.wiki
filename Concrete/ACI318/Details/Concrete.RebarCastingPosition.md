@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/UI/KodestructConcreteACI318DetailsGeneralRebarCastingPositionSelectionLarge.png ]]
 
-# Rebar casting position# 
+# Rebar casting position
 Rebar casting position
 ## Input parameters:
 * 

@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318DetailsDevelopmentLengthStandardHookTensionDevelopmentLengthBasicLarge.png ]]
 
-# Standard hook tension development length (basic)# 
+# Standard hook tension development length (basic)
 Standard hook tension development length
 ## Input parameters:
 * ConcreteMaterial

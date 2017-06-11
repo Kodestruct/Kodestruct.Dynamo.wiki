@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearFrictionShearFrictionShearFrictionStrengthLarge.png ]]
 
-# Shear friction strength# 
+# Shear friction strength
 Shear friction strength
 ## Input parameters:
 * ShearFrictionSurfaceTypeId

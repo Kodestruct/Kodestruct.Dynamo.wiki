@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/UI/KodestructConcreteACI318DetailsClearCoverCaseSelectionLarge.png ]]
 
-# Clear cover case selection# 
+# Clear cover case selection
 Rebar material specification selection 
 ## Input parameters:
 * 

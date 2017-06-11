@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/UI/KodestructConcreteACI318SectionShearAndTorsionTwoWayShearGeneralPunchingReinforcementTypeSelectionLarge.png ]]
 
-# Punching shear reinforcement type selection# 
+# Punching shear reinforcement type selection
 Punching shear reinforcement type selection
 ## Input parameters:
 * 

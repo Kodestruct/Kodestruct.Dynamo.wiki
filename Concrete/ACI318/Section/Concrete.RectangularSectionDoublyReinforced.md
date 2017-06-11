@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionSectionRectangularSectionDoublyReinforcedLarge.png ]]
 
-# Rectangular section doubly reinforced# 
+# Rectangular section doubly reinforced
 Rectangular section doubly reinforced
 ## Input parameters:
 * b

@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318DetailsLapSpliceStraightBarTensionLapSpliceLengthBasicLarge.png ]]
 
-# Tension lap splice length (basic)# 
+# Tension lap splice length (basic)
 Tension lap splice length (basic)
 ## Input parameters:
 * ConcreteMaterial

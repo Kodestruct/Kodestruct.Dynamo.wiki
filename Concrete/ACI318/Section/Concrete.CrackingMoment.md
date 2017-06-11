@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionFlexureAndAxialForceCrackingMomentLarge.png ]]
 
-# Cracking moment# 
+# Cracking moment
 Cracking moment
 ## Input parameters:
 * f_r

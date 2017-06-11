@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/UI/KodestructConcreteACI318SectionShearFrictionShearFrictionContactSurfaceSelectionLarge.png ]]
 
-# Shear friction contact surface selection# 
+# Shear friction contact surface selection
 Shear friction contact surface selection
 ## Input parameters:
 * 

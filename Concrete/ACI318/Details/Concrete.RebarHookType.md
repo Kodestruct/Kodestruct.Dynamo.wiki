@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/UI/KodestructConcreteACI318DetailsGeneralHookTypeSelectionLarge.png ]]
 
-# Rebar hook type# 
+# Rebar hook type
 Rebar hook type
 ## Input parameters:
 * 

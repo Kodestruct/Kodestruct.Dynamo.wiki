@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionOneWayShearNonPrestressedTotalOneWayShearStrengthLarge.png ]]
 
-# Total one way  shear strength# 
+# Total one way  shear strength
 Total one way  shear strength
 ## Input parameters:
 * phiV_c

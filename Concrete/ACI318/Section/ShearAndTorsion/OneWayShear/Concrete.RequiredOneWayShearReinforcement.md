@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionOneWayShearNonPrestressedRequiredOneWayShearReinforcementLarge.png ]]
 
-# Required one way shear reinforcement# 
+# Required one way shear reinforcement
 Required one way shear reinforcement
 ## Input parameters:
 * phiV_s

@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/UI/KodestructConcreteACI318SectionShearAndTorsionTwoWayShearGeneralPunchingPerimeterConfigurationSelectionLarge.png ]]
 
-# Punching shear perimeter configuration type selection# 
+# Punching shear perimeter configuration type selection
 Punching shear perimeter configuration type selection
 ## Input parameters:
 * 

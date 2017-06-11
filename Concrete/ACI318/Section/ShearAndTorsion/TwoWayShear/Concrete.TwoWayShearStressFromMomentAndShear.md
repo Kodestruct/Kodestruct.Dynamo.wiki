@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionTwoWayShearStressesTwoWayShearStressFromMomentAndShearLarge.png ]]
 
-# Two way shear stress from moment and shear# 
+# Two way shear stress from moment and shear
 Two way shear stress from moment
 ## Input parameters:
 * M_ux

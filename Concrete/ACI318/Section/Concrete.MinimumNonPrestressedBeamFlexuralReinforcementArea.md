@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionFlexureAndAxialForceMinimumNonPrestressedBeamFlexuralReinforcementAreaLarge.png ]]
 
-# Minimum non-prestressed beam flexural reinforcement area# 
+# Minimum non-prestressed beam flexural reinforcement area
 Minimum non-prestressed beam flexural reinforcement area
 ## Input parameters:
 * ConcreteSection

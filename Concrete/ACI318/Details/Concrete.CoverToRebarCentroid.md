@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318DetailsCoverCoverToRebarCentroidLarge.png ]]
 
-# Cover to reinforcement centroid# 
+# Cover to reinforcement centroid
 Cover to reinforcement centroid
 ## Input parameters:
 * c_c

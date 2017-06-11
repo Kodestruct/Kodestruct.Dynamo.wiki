@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318DetailsDevelopmentLengthCompressionDevelopmentLengthDetailedLarge.png ]]
 
-# Compression development length (detailed)# 
+# Compression development length (detailed)
 Compression development length Detailed
 ## Input parameters:
 * ConcreteMaterial

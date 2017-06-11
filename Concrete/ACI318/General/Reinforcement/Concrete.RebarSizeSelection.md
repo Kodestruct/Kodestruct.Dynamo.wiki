@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/UI/KodestructConcreteACI318GeneralReinforcementRebarSizeSelectionLarge.png ]]
 
-# Rebar size selection# 
+# Rebar size selection
 Rebar size selection
 ## Input parameters:
 * 

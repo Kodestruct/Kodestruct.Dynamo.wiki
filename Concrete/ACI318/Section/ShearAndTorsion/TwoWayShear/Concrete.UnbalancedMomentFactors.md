@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionShearAndTorsionTwoWayShearStressesUnbalancedMomentFactorsLarge.png ]]
 
-# Unbalanced moment factor# 
+# Unbalanced moment factor
 Factors used to determine unbalanced moment to be transferred by shear
 ## Input parameters:
 * PunchingShearPerimeter

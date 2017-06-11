@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318GeneralGeneralReinforcementRatioLarge.png ]]
 
-# Reinforcement ratio# 
+# Reinforcement ratio
 Reinforcement ratio
 ## Input parameters:
 * A_s

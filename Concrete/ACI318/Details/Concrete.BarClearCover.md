@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318DetailsCoverBarClearCoverLarge.png ]]
 
-# Bar clear cover# 
+# Bar clear cover
 Bar clear cover
 ## Input parameters:
 * CoverCaseId

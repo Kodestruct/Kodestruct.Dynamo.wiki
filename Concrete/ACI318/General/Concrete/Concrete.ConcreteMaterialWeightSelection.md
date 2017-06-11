@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/UI/KodestructConcreteACI318GeneralConcreteConcreteMaterialWeightSelectionLarge.png ]]
 
-# Concrete material weight selection# 
+# Concrete material weight selection
 Concrete material weight selection
 ## Input parameters:
 * 

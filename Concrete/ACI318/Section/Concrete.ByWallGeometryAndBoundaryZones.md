@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionSectionTypesShear wallByWallGeometryAndBoundaryZonesLarge.png ]]
 
-# Shear wall# 
+# Shear wall
 Rectangular section singly reinforced
 ## Input parameters:
 * h_total

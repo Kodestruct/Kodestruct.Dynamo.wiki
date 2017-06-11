@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/UI/KodestructConcreteACI318DetailsGeneralRebarSpliceClassSelectionLarge.png ]]
 
-# Rebar splice class# 
+# Rebar splice class
 Rebar splice class
 ## Input parameters:
 * 

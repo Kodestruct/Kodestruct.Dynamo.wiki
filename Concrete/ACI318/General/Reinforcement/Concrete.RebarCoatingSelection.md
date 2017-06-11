@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/UI/KodestructConcreteACI318GeneralReinforcementRebarCoatingSelectionLarge.png ]]
 
-# Rebar coating selection # 
+# Rebar coating selection 
 Rebar material specification selection 
 ## Input parameters:
 * 

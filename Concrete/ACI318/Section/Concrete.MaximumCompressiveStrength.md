@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionFlexureAndAxialForceMaximumCompressiveStrengthLarge.png ]]
 
-# Maximum compressive strength# 
+# Maximum compressive strength
 Maximum compressive strength
 ## Input parameters:
 * ConcreteSection

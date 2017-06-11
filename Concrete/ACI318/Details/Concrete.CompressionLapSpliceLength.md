@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318DetailsLapSpliceCompressionLapSpliceLengthLarge.png ]]
 
-# Compression lap splice length# 
+# Compression lap splice length
 Compression lap splice length Basic
 ## Input parameters:
 * ConcreteMaterial

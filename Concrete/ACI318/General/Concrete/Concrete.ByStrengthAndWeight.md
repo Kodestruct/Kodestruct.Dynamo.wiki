@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318GeneralConcreteConcreteMaterialByStrengthAndWeightLarge.png ]]
 
-# Concrete material by strength and weight# 
+# Concrete material by strength and weight
 Rebar material
 ## Input parameters:
 * RebarSpecificationId

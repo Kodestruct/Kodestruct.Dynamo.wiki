@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/UI/KodestructConcreteACI318GeneralConcreteLightweightConcreteTypeSelectionLarge.png ]]
 
-# Lightweight concrete type selection# 
+# Lightweight concrete type selection
 Lightweight concrete type selection
 ## Input parameters:
 * 

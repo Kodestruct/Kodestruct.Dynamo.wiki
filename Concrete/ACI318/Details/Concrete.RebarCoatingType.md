@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/UI/KodestructConcreteACI318DetailsGeneralCoatingTypeSelectionLarge.png ]]
 
-# Rebar coating type# 
+# Rebar coating type
 Rebar coating type
 ## Input parameters:
 * 

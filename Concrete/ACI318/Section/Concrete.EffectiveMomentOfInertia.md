@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionFlexureAndAxialForceEffectiveMomentOfInertiaLarge.png ]]
 
-# Effective moment of inertia# 
+# Effective moment of inertia
 Effective moment of inertia
 ## Input parameters:
 * I_cr

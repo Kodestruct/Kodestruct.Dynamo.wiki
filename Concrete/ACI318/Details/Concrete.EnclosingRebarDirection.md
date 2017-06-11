@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/UI/KodestructConcreteACI318DetailsGeneralEnclosingRebarDirectionSelectionLarge.png ]]
 
-# Enclosing rebar direction# 
+# Enclosing rebar direction
 Enclosing rebar direction
 ## Input parameters:
 * 

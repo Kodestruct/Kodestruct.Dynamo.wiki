@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318SectionSectionSectionTypesRectangularSectionFourSideReinforcedLarge.png ]]
 
-# Rectangular section arbitrary reinforcement# 
+# Rectangular section arbitrary reinforcement
 Rectangular section arbitrary reinforcement
 ## Input parameters:
 * ConcreteShape

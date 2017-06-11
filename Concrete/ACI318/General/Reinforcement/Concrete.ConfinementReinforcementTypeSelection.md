@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/UI/KodestructConcreteACI318GeneralReinforcementConfinementReinforcementTypeSelectionLarge.png ]]
 
-# Confinement type selection# 
+# Confinement type selection
 Type of confinement reinforcement
 ## Input parameters:
 * 

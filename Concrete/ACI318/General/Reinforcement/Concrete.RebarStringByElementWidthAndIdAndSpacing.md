@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318GeneralReinforcementSizeAreaAndPropertiesRebarStringByElementWidthAndIdAndSpacingLarge.png ]]
 
-# Rebar string by element width and Id and spacing# 
+# Rebar string by element width and Id and spacing
 Rebar string by width and spacing
 ## Input parameters:
 * RebarSizeId

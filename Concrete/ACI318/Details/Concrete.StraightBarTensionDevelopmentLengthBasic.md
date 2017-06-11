@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318DetailsDevelopmentLengthStraightBarTensionDevelopmentLengthBasicLarge.png ]]
 
-# Tension development length (basic)# 
+# Tension development length (basic)
 Tension development length (basic)
 ## Input parameters:
 * ConcreteMaterial

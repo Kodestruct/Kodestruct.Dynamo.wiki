@@ -1,6 +1,6 @@
 [[/images/Icons/Concrete/ZT/ConcreteACI318DetailsCoverTendonClearCoverLarge.png ]]
 
-# Tendon clear cover# 
+# Tendon clear cover
 Tendon clear cover
 ## Input parameters:
 * CoverCaseId
