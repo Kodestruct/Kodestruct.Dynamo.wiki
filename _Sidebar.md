@@ -1,5 +1,5 @@
-1. [[Analysis|Analysis]]
-1. [[Loads|Loads]]
+1. [[Analysis nodes|Analysis nodes]]
+1. [[Load nodes|Load nodes]]
 1. [[Structural Steel|Steel]]
 1. [[Reinforced Concrete|Concrete]]
 1. [[General|General]]
