@@ -2,6 +2,6 @@
 1. [[Load nodes|Load nodes]]
 1. [[Steel nodes|Steel nodes]]
 1. [[Concrete nodes|Concrete nodes]]
-1. [[General|General]]
+1. [[General nodes|General nodes]]
 1. [[Wood nodes|Wood nodes]]
 1. [[Aluminum|Aluminum]]
