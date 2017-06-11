@@ -7,7 +7,7 @@ Kodestruct nodes allow you to perform structural calculations directly in Dynamo
 1. [[Structural Steel|Steel]]
 1. [[Reinforced Concrete|Concrete]]
 1. [[General|General]]
-1. [[Wood|Wood nodes]]
+1. [[Wood nodes|Wood nodes]]
 1. [[Aluminum|Aluminum]]
 
 You can find some useful videos here:
