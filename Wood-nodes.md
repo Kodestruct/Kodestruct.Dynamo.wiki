@@ -31,12 +31,12 @@ Below is the list of available nodes:
 # Design values
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub> [[Adjusted bending design value|Wood.ColumnStabilityFactor]]</sub>|<sub>Column stability factor</sub>|
-<sub> [[Adjusted compression design value|Wood.FlatUseFactor]]</sub>|<sub>Flat use factor</sub>|
-<sub> [[Adjusted shear design value|Wood.IncisingFactor]]</sub>|<sub>Incising factor</sub>|
-<sub> [[Adjusted tension design value|Wood.RepetitiveMemberFactor]]</sub>|<sub>Repetitive member factor</sub>|
-<sub> [[Adjusted modulus of elasticity|Wood.SizeFactor]]</sub>|<sub>Size factor</sub>|
-<sub> [[Adjusted minimum modulus of elasticity|Wood.TemperatureFactor]]</sub>|<sub>Temperature factor</sub>|
+<sub> [[Adjusted bending design value|Wood.AdjustedBendingDesignValue]]</sub>|<sub>Column stability factor</sub>|
+<sub> [[Adjusted compression design value|Wood.AdjustedCompressionDesignValue]]</sub>|<sub>Flat use factor</sub>|
+<sub> [[Adjusted shear design value|Wood.AdjustedShearDesignValue]]</sub>|<sub>Incising factor</sub>|
+<sub> [[Adjusted tension design value|Wood.AdjustedTensionDesignValue]]</sub>|<sub>Repetitive member factor</sub>|
+<sub> [[Adjusted modulus of elasticity|Wood.AdjustedModulusOfElasticity]]</sub>|<sub>Size factor</sub>|
+<sub> [[Adjusted minimum modulus of elasticity|Wood.AdjustedMinimumModulusOfElasticity]]</sub>|<sub>Temperature factor</sub>|
 # Connections
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
