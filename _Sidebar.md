@@ -4,4 +4,4 @@
 1. [[Concrete nodes|Concrete nodes]]
 1. [[General nodes|General nodes]]
 1. [[Wood nodes|Wood nodes]]
-1. [[Aluminum|Aluminum]]
+1. [[Aluminum|Aluminum nodes]]
