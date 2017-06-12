@@ -23,7 +23,4 @@ Below is the list of available nodes:
 <sub> [[Flexural local buckling|Aluminum.FlexuralLocalBuckling]]</sub>|<sub>Flexural local buckling</sub>|
 <sub> [[Flexural yielding and rupture|Aluminum.FlexuralYieldingAndRupture]]</sub>|<sub>Flexural yielding and rupture</sub>|
 <sub> [[Flexural lateral-torsional buckling|Aluminum.FlexuralLateralTorsionalBuckling]]</sub>|<sub>Flexural lateral-torsional buckling</sub>|
-<sub> [[Compressive critical stress|Aluminum.CompressiveCriticalStress]]</sub>|<sub>Buckling modification factor</sub>|
-<sub> [[Compression local buckling|Aluminum.CompressionLocalBuckling]]</sub>|<sub></sub>|
-<sub> [[Compression flexural buckling|Aluminum.CompressionFlexuralBuckling]]</sub>|<sub>Compression flexural buckling</sub>|
-<sub> [[Shear yielding and rupture|Aluminum.ShearYieldingAndRupture]]</sub>|<sub>Shear yielding and rupture</sub>|
+
