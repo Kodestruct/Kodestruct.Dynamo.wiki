@@ -6,6 +6,8 @@ The following rules general rules apply to all steel nodes:
 Below is the list of available nodes:
 
 #General
+| <sub>Node name </sub>       | <sub>Description</sub>
+| ------------- |:-------------|
 <sub> [[Material selection |Aluminum.MaterialSelection]]</sub>|<sub>Material selection </sub>|
 <sub> [[Aluminum material|Aluminum.AluminumMaterial]]</sub>|<sub>Aluminum material</sub>|
 <sub> [[Material mechanical properties|Aluminum.MaterialMechanicalProperties]]</sub>|<sub>Material mechanical properties</sub>|
@@ -15,6 +17,8 @@ Below is the list of available nodes:
 <sub> [[Lateral support type selection|Aluminum.LateralSupportTypeSelection]]</sub>|<sub>Lateral support type selection</sub>|
 <sub> [[Buckling constants|Aluminum.BucklingConstants]]</sub>|<sub>Buckling constants</sub>|
 #Flexure
+| <sub>Node name </sub>       | <sub>Description</sub>
+| ------------- |:-------------|
 <sub> [[Flexural local buckling critical stress|Aluminum.FlexuralLocalBucklingCriticalStress]]</sub>|<sub>Buckling modification factor</sub>|
 <sub> [[Flexural local buckling|Aluminum.FlexuralLocalBuckling]]</sub>|<sub>Flexural local buckling</sub>|
 <sub> [[Flexural yielding and rupture|Aluminum.FlexuralYieldingAndRupture]]</sub>|<sub>Flexural yielding and rupture</sub>|
